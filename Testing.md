@@ -2,7 +2,7 @@
 `patch reload EmuEngine.MayorModCP`
 
 ## Events
-- `debug ebi MayorMod.NewMayorEvent`
+- `debug ebi MayorMod.MayorSpeechEvent`
 - `debug ebi MayorMod.NeedMayorEvent`
 
 ## Items
