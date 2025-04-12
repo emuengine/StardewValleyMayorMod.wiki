@@ -1,3 +1,8 @@
+### Dependencies 
+- Content Patcher
+- SMAPI
+
+
 ### Outline of the mod
 
 - From the start of year 2 the event with gil can be triggered in the adventure guild.
