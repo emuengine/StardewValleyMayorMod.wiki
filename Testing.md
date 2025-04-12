@@ -1,12 +1,19 @@
-## Handy test commands
+# Handy test commands
 `patch reload EmuEngine.MayorModCP`
 
-### Events
+## Events
 - `debug ebi MayorMod.NewMayorEvent`
 - `debug ebi MayorMod.NeedMayorEvent`
 
-### Items
+## Items
 - `debug createdebris EmuEngine.MayorModCP_ElectionSign`
 - `debug createdebris EmuEngine.MayorModCP_Ballot`
 - `debug createdebris EmuEngine.MayorModCP_BallotUsed`
 - `debug createdebris EmuEngine.MayorModCP_Leaflet`
+
+##Maps
+-  `debug warp MayorMod_NewMayorStage`
+-  `debug warp MayorMod_AdventureGuild`
+-  `debug warp MayorMod_ManorHouse`
+-  `debug warp MayorMod_RegistrationOffice`
+-  `debug warp MayorMod_VotingOffice`
