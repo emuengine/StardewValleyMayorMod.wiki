@@ -18,3 +18,7 @@
 - You can then talk to the villagers about recruiting 1 of them for the city council.
 - You can schedule a city council meeting on the next free day in the mayor house
 - There can be a few different types of meetings. Some where you actually make changes to the town and some where basically nothing happens. After you have done all your decisions the do nothing ones will be the norm.
+    - Fire pam from bus service
+    - Clean up town early
+    - Add police route at night
+    - Change taxes to reduce prices
