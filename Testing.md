@@ -9,3 +9,4 @@
 - `debug createdebris EmuEngine.MayorModCP_ElectionSign`
 - `debug createdebris EmuEngine.MayorModCP_Ballot`
 - `debug createdebris EmuEngine.MayorModCP_BallotUsed`
+- `debug createdebris EmuEngine.MayorModCP_Leaflet`
