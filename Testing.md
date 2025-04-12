@@ -12,7 +12,7 @@
 - `debug createdebris EmuEngine.MayorModCP_Leaflet`
 
 ##Maps
--  `debug warp MayorMod_NewMayorStage`
+-  `debug warp MayorMod_MayorSpeechStage`
 -  `debug warp MayorMod_AdventureGuild`
 -  `debug warp MayorMod_ManorHouse`
 -  `debug warp MayorMod_RegistrationOffice`
