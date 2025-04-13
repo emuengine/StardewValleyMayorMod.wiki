@@ -19,4 +19,4 @@
 -  `debug warp MayorMod_VotingOffice`
 
 #Quests
-- `quest EmuEngine.MayorModCP_Quest.CampaignWithLeafletsQuest`
+- `debug quest EmuEngine.MayorModCP_CampaignWithLeafletsQuest`
