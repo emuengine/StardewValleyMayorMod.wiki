@@ -17,3 +17,6 @@
 -  `debug warp MayorMod_ManorHouse`
 -  `debug warp MayorMod_RegistrationOffice`
 -  `debug warp MayorMod_VotingOffice`
+
+#Quests
+- `quest EmuEngine.MayorModCP_Quest.CampaignWithLeafletsQuest`
