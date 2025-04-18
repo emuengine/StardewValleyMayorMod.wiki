@@ -5,7 +5,7 @@
 
 ### Outline of the mod
 
-- From the start of year 2 the event with Gil can be triggered in the adventure guild.
+- From the start of year 2 an event can be triggered in the adventure guild to start the MayorMod.
 - The next day you will get a letter to register.
 - Can craft election signs and leaflets
 - Then you need to talk to the villagers to get them to vote for you. Giving them a leaflet adds to the percentage chance they vote for you.
