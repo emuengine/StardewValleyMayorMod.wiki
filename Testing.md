@@ -5,6 +5,7 @@
 - `debug ebi MayorMod.MayorSpeechEvent`
 - `debug ebi MayorMod.NeedMayorEvent`
 - `debug ebi MayorMod.CouncilMeetingEvent`
+-  `debug ebi MayorMod.WorriedLewisEvent`
 
 ## Items
 - `debug createdebris EmuEngine.MayorModCP_ElectionSign`
