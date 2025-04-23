@@ -23,3 +23,6 @@
 
 #Quests
 - `debug quest EmuEngine.MayorModCP_CampaignWithLeafletsQuest`
+
+#Mails
+- `broadcastmailbox EmuEngine.MayorModCP_ElectedAsMayor`
