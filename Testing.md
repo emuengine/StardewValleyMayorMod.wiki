@@ -2,10 +2,10 @@
 `patch reload EmuEngine.MayorModCP`
 
 ## Events
-- `debug ebi MayorMod.MayorSpeechEvent`
-- `debug ebi MayorMod.NeedMayorEvent`
-- `debug ebi MayorMod.CouncilMeetingEvent`
--  `debug ebi MayorMod.WorriedLewisEvent`
+- `debug ebi EmuEngine.MayorModCP.MayorSpeechEvent`
+- `debug ebi EmuEngine.MayorModCP.NeedMayorEvent`
+- `debug ebi EmuEngine.MayorModCP.CouncilMeetingEvent`
+-  `debug ebi EmuEngine.MayorModCP.WorriedLewisEvent`
 
 ## Items
 - `debug createdebris EmuEngine.MayorModCP_ElectionSign`
@@ -14,11 +14,11 @@
 - `debug createdebris EmuEngine.MayorModCP_Leaflet`
 
 ##Maps
--  `debug warp MayorMod_MayorSpeechStage`
--  `debug warp MayorMod_AdventureGuild`
--  `debug warp MayorMod_ManorHouse`
--  `debug warp MayorMod_RegistrationOffice`
--  `debug warp MayorMod_VotingOffice`
+-  `debug warp EmuEngine.MayorModCP_MayorSpeechStage`
+-  `debug warp EmuEngine.MayorModCP_AdventureGuild`
+-  `debug warp EmuEngine.MayorModCP_ManorHouse`
+-  `debug warp EmuEngine.MayorModCP_RegistrationOffice`
+-  `debug warp EmuEngine.MayorModCP_VotingOffice`
 
 #Quests
 - `debug quest EmuEngine.MayorModCP_CampaignWithLeafletsQuest`
