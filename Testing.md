@@ -17,6 +17,7 @@
 -  `debug warp EmuEngine.MayorModCP_MayorSpeechStage`
 -  `debug warp EmuEngine.MayorModCP_AdventureGuild`
 -  `debug warp EmuEngine.MayorModCP_ManorHouse`
+-  `debug warp EmuEngine.MayorModCP_ManorHouseBasement`
 -  `debug warp EmuEngine.MayorModCP_RegistrationOffice`
 -  `debug warp EmuEngine.MayorModCP_VotingOffice`
 
