@@ -13,7 +13,7 @@
 - `debug createdebris EmuEngine.MayorModCP_BallotUsed`
 - `debug createdebris EmuEngine.MayorModCP_Leaflet`
 
-##Maps
+## Maps
 -  `debug warp EmuEngine.MayorModCP_MayorSpeechStage`
 -  `debug warp EmuEngine.MayorModCP_AdventureGuild`
 -  `debug warp EmuEngine.MayorModCP_ManorHouse`
@@ -21,8 +21,9 @@
 -  `debug warp EmuEngine.MayorModCP_RegistrationOffice`
 -  `debug warp EmuEngine.MayorModCP_VotingOffice`
 
-#Quests
+## Quests
 - `debug quest EmuEngine.MayorModCP_CampaignWithLeafletsQuest`
 
-#Mails
+## Mails
+- `debug seenmail EmuEngine.MayorModCP_ManorHouseUnderConstruction`
 - `broadcastmailbox EmuEngine.MayorModCP_ElectedAsMayor`
