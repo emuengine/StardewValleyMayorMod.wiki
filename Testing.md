@@ -2,10 +2,10 @@
 `patch reload EmuEngine.MayorModCP`
 
 ## Events
-- `debug ebi EmuEngine.MayorModCP.MayorSpeechEvent`
-- `debug ebi EmuEngine.MayorModCP.NeedMayorEvent`
-- `debug ebi EmuEngine.MayorModCP.CouncilMeetingEvent`
--  `debug ebi EmuEngine.MayorModCP.WorriedLewisEvent`
+- `debug ebi EmuEngine.MayorModCP_MayorSpeechEvent`
+- `debug ebi EmuEngine.MayorModCP_NeedMayorEvent`
+- `debug ebi EmuEngine.MayorModCP_CouncilMeetingEvent`
+-  `debug ebi EmuEngine.MayorModCP_WorriedLewisEvent`
 
 ## Items
 - `debug createdebris EmuEngine.MayorModCP_ElectionSign`
