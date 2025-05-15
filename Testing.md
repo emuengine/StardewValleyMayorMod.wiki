@@ -8,7 +8,7 @@
 - `debug ebi EmuEngine.MayorModCP_WorriedLewisEvent`
 - `debug ebi EmuEngine.MayorModCP_ManorHouseIntroEvent`
 
-###Council Events
+### Council Events
 - `debug ebi EmuEngine.MayorModCP_CouncilMeetingIntroEvent`
 - `debug ebi EmuEngine.MayorModCP_CouncilMeetingTavernHoursEvent`
 - `debug ebi EmuEngine.MayorModCP_CouncilMeetingTownSecurityEvent`
