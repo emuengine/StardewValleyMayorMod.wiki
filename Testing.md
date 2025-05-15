@@ -5,8 +5,13 @@
 - `debug ebi EmuEngine.MayorModCP_MayorSpeechEvent`
 - `debug ebi EmuEngine.MayorModCP_NeedMayorEvent`
 - `debug ebi EmuEngine.MayorModCP_CouncilMeetingEvent`
--  `debug ebi EmuEngine.MayorModCP_WorriedLewisEvent`
--  `debug ebi EmuEngine.MayorModCP_ManorHouseIntroEvent`
+- `debug ebi EmuEngine.MayorModCP_WorriedLewisEvent`
+- `debug ebi EmuEngine.MayorModCP_ManorHouseIntroEvent`
+
+###Council Events
+- `debug ebi EmuEngine.MayorModCP_CouncilMeetingIntroEvent`
+- `debug ebi EmuEngine.MayorModCP_CouncilMeetingTavernHoursEvent`
+- `debug ebi EmuEngine.MayorModCP_CouncilMeetingTownSecurityEvent`
 
 ## Items
 - `debug createdebris EmuEngine.MayorModCP_ElectionSign`
