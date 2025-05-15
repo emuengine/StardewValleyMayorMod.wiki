@@ -26,6 +26,7 @@
 -  `debug warp EmuEngine.MayorModCP_ManorHouseBasement`
 -  `debug warp EmuEngine.MayorModCP_RegistrationOffice`
 -  `debug warp EmuEngine.MayorModCP_VotingOffice`
+-  `debug warp EmuEngine.MayorModCP_MayorModWarpRoom`
 
 ## Quests
 - `debug quest EmuEngine.MayorModCP_CampaignWithLeafletsQuest`
