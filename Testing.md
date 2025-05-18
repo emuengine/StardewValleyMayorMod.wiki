@@ -21,6 +21,7 @@
 
 ## Maps
 -  `debug warp EmuEngine.MayorModCP_MayorSpeechStage`
+-  `debug warp EmuEngine.MayorModCP_ForestStageArea`
 -  `debug warp EmuEngine.MayorModCP_AdventureGuild`
 -  `debug warp EmuEngine.MayorModCP_ManorHouse`
 -  `debug warp EmuEngine.MayorModCP_ManorHouseBasement`
