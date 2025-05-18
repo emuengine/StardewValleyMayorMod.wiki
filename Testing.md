@@ -2,7 +2,7 @@
 `patch reload EmuEngine.MayorModCP`
 
 ## Events
-- `debug ebi EmuEngine.MayorModCP_MayorSpeechEvent`
+- `debug ebi EmuEngine.MayorModCP_MayorWinSpeechEvent`
 - `debug ebi EmuEngine.MayorModCP_NeedMayorEvent`
 - `debug ebi EmuEngine.MayorModCP_CouncilMeetingEvent`
 - `debug ebi EmuEngine.MayorModCP_WorriedLewisEvent`
