@@ -1,0 +1,4 @@
+- 5 hearts to vote for you
+- leaflets gives the equivalent of a heart for person
+- talking to them gives the equivalent of a heart for person
+- win debates lowers to 4 hearts to in order to vote for you
