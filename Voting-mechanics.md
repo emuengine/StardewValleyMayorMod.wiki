@@ -1,4 +1,6 @@
-- 5 hearts to vote for you
-- leaflets gives the equivalent of a heart for person
-- talking to them gives the equivalent of a heart for person
-- win debates lowers to 4 hearts to in order to vote for you
+- Need greater than 5 heart threshold for NPC to vote for you.
+- Lewis has a +3 extra heart difficulty.
+- Giving a leaflet to NPC adds +1 extra heart.
+- Talking to NPC about your campaign adds +1 extra heart.
+- Winning the debate reduces the heart threshold by 1 for all NPCs.
+- NPCs with less than the heart threshold have a percentage chance to vote for you </br> `heartNum * (1/threshold)`
