@@ -20,6 +20,7 @@
 - `debug createdebris EmuEngine.MayorModCP_Ballot`
 - `debug createdebris EmuEngine.MayorModCP_BallotUsed`
 - `debug createdebris EmuEngine.MayorModCP_Leaflet`
+- `debug createdebris EmuEngine.MayorModCP_MayorSuitJacket`
 
 ## Maps
 -  `debug warp EmuEngine.MayorModCP_MayorSpeechStage`
