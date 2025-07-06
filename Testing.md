@@ -9,6 +9,7 @@
 - `debug ebi EmuEngine.MayorModCP_WorriedLewisEvent`
 - `debug ebi EmuEngine.MayorModCP_ManorHouseIntroEvent`
 - `debug ebi EmuEngine.MayorModCP_MayorDebateEvent`
+- `debug ebi EmuEngine.MayorModCP_TreePlantingEvent`
 
 ### Council Events
 - `debug ebi EmuEngine.MayorModCP_CouncilMeetingIntroEvent`
