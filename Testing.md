@@ -16,7 +16,7 @@
 - `debug ebi EmuEngine.MayorModCP_CouncilMeetingTavernHoursEvent`
 - `debug ebi EmuEngine.MayorModCP_CouncilMeetingTownSecurityEvent`
 - `debug ebi EmuEngine.MayorModCP_CouncilMeetingRiverCleanupEvent`
-- `debug ebi EmuEngine.MayorModCP_TownRoadsEvent`
+- `debug ebi EmuEngine.MayorModCP_CouncilMeetingTownRoadsEvent`
 
 ## Items
 - `debug createdebris EmuEngine.MayorModCP_ElectionSign`
