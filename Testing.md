@@ -10,13 +10,13 @@
 - `debug ebi EmuEngine.MayorModCP_ManorHouseIntroEvent`
 - `debug ebi EmuEngine.MayorModCP_MayorDebateEvent`
 - `debug ebi EmuEngine.MayorModCP_TreePlantingEvent`
-- `debug ebi EmuEngine.MayorModCP_TownRoadsEvent`
 
 ### Council Events
 - `debug ebi EmuEngine.MayorModCP_CouncilMeetingIntroEvent`
 - `debug ebi EmuEngine.MayorModCP_CouncilMeetingTavernHoursEvent`
 - `debug ebi EmuEngine.MayorModCP_CouncilMeetingTownSecurityEvent`
 - `debug ebi EmuEngine.MayorModCP_CouncilMeetingRiverCleanupEvent`
+- `debug ebi EmuEngine.MayorModCP_TownRoadsEvent`
 
 ## Items
 - `debug createdebris EmuEngine.MayorModCP_ElectionSign`
