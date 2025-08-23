@@ -3,7 +3,9 @@
 
 ## Events
 - `debug ebi EmuEngine.MayorModCP_MayorWinSpeechEvent`
+- `debug ebi EmuEngine.MayorModCP_MayorWinSpeechMorrisEvent`
 - `debug ebi EmuEngine.MayorModCP_MayorLoseEvent`
+- `debug ebi EmuEngine.MayorModCP_MayorLoseMorrisEvent`
 - `debug ebi EmuEngine.MayorModCP_NeedMayorEvent`
 - `debug ebi EmuEngine.MayorModCP_NeedMayorMorrisEvent`
 - `debug ebi EmuEngine.MayorModCP_CouncilMeetingEvent`
