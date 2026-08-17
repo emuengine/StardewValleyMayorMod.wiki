@@ -1,2 +1,0 @@
-- The Campaign
-- How Voting Works
