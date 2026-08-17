@@ -19,8 +19,8 @@ So with default settings a villager with 5 hearts who was canvassed will vote fo
 
 - Marlon (SVE) - always votes for you because he's your campaign manager.
 - Gus - will vote for you if Marlon's campaign letter about him arrives during your campaign.
-- The current mayor (Lewis or Morris in SVE) - needs 3 extra points to be persuaded to vote against themselves.
-- Former council members (Gus, Penny, and Maru) - keen on restoring the council so they need a 2 fewer point threshold.
+- The current mayor - Lewis (Morris in SVE) needs 3 extra points to be persuaded to vote against himself.
+- Former council members - Gus, Penny, and Maru are keen on restoring the council so they need a 2 fewer point threshold.
 
 ## Winning
 
