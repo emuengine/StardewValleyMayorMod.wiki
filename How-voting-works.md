@@ -1,7 +1,4 @@
-# How Voting Works
-
 This page explains the full mechanics behind the election result.
-
 
 ## How each villager decides
 
