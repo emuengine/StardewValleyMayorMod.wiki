@@ -15,11 +15,12 @@ The timeline below assumes the default 14-day campaign (see [Configuration](Conf
 | Day 14 | Election day and the voting booth is in the town. |
 | Day 15 | The official result arrives by mail. If you win go to town to start the ceremony. |
 
-## Ways to win votes
-### Voters
-The mod only counts voters that you can interact with as voters. 
 
-#### Vanilla Voters 
+## Voters
+The mod only counts villagers that you can interact with as voters.
+
+### Vanilla Voters 
+
 | | | | | | | | | | | 
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | <img width="50" height="50" alt="Alex" src="https://stardewvalleywiki.com/mediawiki/images/0/04/Alex.png" /> | <img width="50" height="50" alt="Elliott" src="https://stardewvalleywiki.com/mediawiki/images/b/bd/Elliott.png" /> | <img width="50" height="50" alt="Harvey" src="https://stardewvalleywiki.com/mediawiki/images/9/95/Harvey.png" /> | <img width="50" height="50" alt="Sam" src="https://stardewvalleywiki.com/mediawiki/images/9/94/Sam.png" /> | <img width="50" height="50" alt="Sebastian" src="https://stardewvalleywiki.com/mediawiki/images/a/a8/Sebastian.png" /> | <img width="50" height="50" alt="Shane" src="https://stardewvalleywiki.com/mediawiki/images/8/8b/Shane.png" /> | <img width="50" height="50" alt="Abigail" src="https://stardewvalleywiki.com/mediawiki/images/8/88/Abigail.png" /> | <img width="50" height="50" alt="Emily" src="https://stardewvalleywiki.com/mediawiki/images/2/28/Emily.png" /> | <img width="50" height="50" alt="Haley" src="https://stardewvalleywiki.com/mediawiki/images/1/1b/Haley.png" /> | <img width="50" height="50" alt="Leah" src="https://stardewvalleywiki.com/mediawiki/images/e/e6/Leah.png" /> |
@@ -29,12 +30,26 @@ The mod only counts voters that you can interact with as voters.
 | <img width="50" height="50" alt="Kent" src="https://stardewvalleywiki.com/mediawiki/images/2/2b/Lewis.png" /> | <img width="50" height="50" alt="Kent" src="https://stardewvalleywiki.com/mediawiki/images/3/31/Linus.png" /> | <img width="50" height="50" alt="Kent" src="https://stardewvalleywiki.com/mediawiki/images/5/52/Marnie.png" /> | <img width="50" height="50" alt="Kent" src="https://stardewvalleywiki.com/mediawiki/images/d/da/Pam.png" /> | <img width="50" height="50" alt="Kent" src="https://stardewvalleywiki.com/mediawiki/images/7/7e/Pierre.png" /> | <img width="50" height="50" alt="Kent" src="https://stardewvalleywiki.com/mediawiki/images/1/1b/Robin.png" /> | <img width="50" height="50" alt="Kent" src="https://stardewvalleywiki.com/mediawiki/images/8/82/Willy.png" /> | <img width="50" height="50" alt="Kent" src="https://stardewvalleywiki.com/mediawiki/images/c/c7/Wizard.png" /> |
 | Lewis | Linus | Marnie | Pam | Pierre | Robin | Willy | Wizard |
 
-#### Stardew Valley Expanded Voters
+### Stardew Valley Expanded Voters
 
 | | | | | | | | | | | 
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | <img width="50" height="50" alt="Claire" src="https://github.com/user-attachments/assets/10ab5e9a-4500-4934-a777-3f7675890710" /> | <img width="50" height="50" alt="Lance" src="https://github.com/user-attachments/assets/a66a2ea0-f835-4dc6-84f5-0a9ede876c73" /> | <img width="50" height="50" alt="Olivia" src="https://github.com/user-attachments/assets/4b014857-1061-49b0-8425-e4849f9200b3" /> | <img width="50" height="50" alt="Sophia" src="https://github.com/user-attachments/assets/83a3663f-db5b-4a55-9113-63a353a4d62f" /> | <img width="50" height="50" alt="Victor" src="https://github.com/user-attachments/assets/09a1c2ea-9097-4cd8-b0d2-9badb522cd0f" /> | <img width="50" height="50" alt="Andy" src="https://github.com/user-attachments/assets/774c948b-221f-44b5-b526-c1b40d63308d" /> | <img width="50" height="50" alt="Gunther" src="https://github.com/user-attachments/assets/921c9fc4-d44d-4131-9e0d-6f870573281c" /> | <img width="50" height="50" alt="Marlon" src="https://github.com/user-attachments/assets/795b796a-c627-49e9-a5bf-32728a94bff3" />| <img width="50" height="50" alt="Morris" src="https://github.com/user-attachments/assets/39b4bb16-6b5d-4957-98e4-0e6c85477c5a" />  | <img width="50" height="50" alt="Susan " src="https://github.com/user-attachments/assets/48876c4b-5961-4242-ad2d-cebc3d5abf47" /> |
 | Claire | Lance | Olivia | Sophia | Victor | Andy | Gunther | Marlon | Morris | Susan | 
+
+## Ways to win votes
+
+- Friendship - The biggest factor in the election is how much the voters like you. Each friendship heart that you have with a villager counts toward their decision to vote for you. This is part of the reason why the mod starts in the second year so people have time to get to know you.
+
+- Canvassing - While campaigning you can talk to villagers about the election. Canvassing a villager helps move them towards voting for you. Try to speak to everyone in town before election day.
+
+- Election Leaflets - You will receive Election Leaflets describing your policies. Hand them to villagers like a gift. Each voter who received a leaflet is more likely to vote for you.
+
+- Campaign support - Marlon is your campaign manager and is working behind the scenes on your behalf. His efforts can help win you a vote or two so keep an eye on your mailbox.
+
+- The debate - Three days (default) before the election the mayoral debate will take place. You'll be told the specific date by mail. The debate can be started by going into town on the day and the event will proceed to the debate stage. During the debate you answer a series of questions about your plans for the town. Performing well gives _every_ voter a nudge in your favour.
+
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/3f59104d-fea9-4571-8d28-93bba1d446f2" />
 
 
 ## Checking the polls
