@@ -79,7 +79,7 @@ On the voting day the polling station will open in town. The polling station is 
 
 There will be a voting sign in town pointing the way. The villager schedule will be updated for the day and will drop by the polling station during the day to cast their own ballots.
 
-Anyone (including you and any [farmhands](Multiplayer) can vote:
+Anyone (including you and any [farmhands](Multiplayer)) can vote:
 
 1. Talk to [Officer Mike](NPCs) at the security desk to receive a [Ballot](Items).
 2. Take the ballot to a voting booth and mark your chosen candidate.
