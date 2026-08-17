@@ -1,7 +1,51 @@
 ## Campaign timeline
 
+The timeline below assumes the default 14-day campaign (see [Configuration](Configuration)). If election day would land on a festival, it's pushed back, and mail delivery can vary by a day.
+
+| Day | What happens |
+|---|---|
+| Day 0 | The Adventure Guild event where you agree to run for mayor. The election is scheduled 14 days out. |
+| Day 1 | Registration confirmation letter from Angela (S.V. Election Committee) with the election date. In multiplayer, farmhands get their own letter. |
+| Days 2–3 | Marlon's letter advising to talk with voters arrives including 20 Election Leaflets. Canvassing begins and the _Polling Data_ phone line is available. |
+| Days 4 | Marlon's letter mentioning old town council members are open to supporting your bid. |
+| Days 5 | Angela's letter announces the debate date. |
+| Days 10 | Marlon's letter he's convinced Gus to vote for you, and includes an [Election Sign](Items) to put up in town. |
+| Day 11 | Debate day which can be started by going into town. |
+| Day 13 | The "Voting is tomorrow" reminder letter is sent to every player. |
+| Day 14 | Election day and the voting booth is in the town. |
+| Day 15 | The official result arrives by mail. If you win go to town to start the ceremony. |
+
 ## Ways to win votes
+### Voters
+The mod only counts voters that you can interact with as voters
+
+
+
+
+#### Vanilla Voters 
+| | | | | | | | | | | 
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| <img width="50" height="50" alt="Alex" src="https://stardewvalleywiki.com/mediawiki/images/0/04/Alex.png" /> | <img width="50" height="50" alt="Elliott" src="https://stardewvalleywiki.com/mediawiki/images/b/bd/Elliott.png" /> | <img width="50" height="50" alt="Harvey" src="https://stardewvalleywiki.com/mediawiki/images/9/95/Harvey.png" /> | <img width="50" height="50" alt="Sam" src="https://stardewvalleywiki.com/mediawiki/images/9/94/Sam.png" /> | <img width="50" height="50" alt="Sebastian" src="https://stardewvalleywiki.com/mediawiki/images/a/a8/Sebastian.png" /> | <img width="50" height="50" alt="Shane" src="https://stardewvalleywiki.com/mediawiki/images/8/8b/Shane.png" /> | <img width="50" height="50" alt="Abigail" src="https://stardewvalleywiki.com/mediawiki/images/8/88/Abigail.png" /> | <img width="50" height="50" alt="Emily" src="https://stardewvalleywiki.com/mediawiki/images/2/28/Emily.png" /> | <img width="50" height="50" alt="Haley" src="https://stardewvalleywiki.com/mediawiki/images/1/1b/Haley.png" /> | <img width="50" height="50" alt="Leah" src="https://stardewvalleywiki.com/mediawiki/images/e/e6/Leah.png" /> |
+| Alex | Elliott | Harvey | Sam | Sebastian | Shane | Abigail | Emily | Haley | Leah | 
+| <img width="50" height="50" alt="Maru" src="https://stardewvalleywiki.com/mediawiki/images/f/f8/Maru.png" /> | <img width="50" height="50" alt="Penny" src="https://stardewvalleywiki.com/mediawiki/images/a/ab/Penny.png" /> | <img width="50" height="50" alt="Caroline" src="https://stardewvalleywiki.com/mediawiki/images/8/87/Caroline.png" /> | <img width="50" height="50" alt="Clint" src="https://stardewvalleywiki.com/mediawiki/images/3/31/Clint.png" /> | <img width="50" height="50" alt="Demetrius" src="https://stardewvalleywiki.com/mediawiki/images/f/f9/Demetrius.png" /> | <img width="50" height="50" alt="Evelyn" src="https://stardewvalleywiki.com/mediawiki/images/8/8e/Evelyn.png" /> | <img width="50" height="50" alt="George" src="https://stardewvalleywiki.com/mediawiki/images/7/78/George.png" /> | <img width="50" height="50" alt="Gus" src="https://stardewvalleywiki.com/mediawiki/images/5/52/Gus.png" /> | <img width="50" height="50" alt="Jodi" src="https://stardewvalleywiki.com/mediawiki/images/4/41/Jodi.png" /> | <img width="50" height="50" alt="Kent" src="https://stardewvalleywiki.com/mediawiki/images/9/99/Kent.png" /> |  
+| Maru | Penny | Caroline | Clint | Demetrius | Evelyn | George | Gus | Jodi | Kent | 
+| <img width="50" height="50" alt="Kent" src="https://stardewvalleywiki.com/mediawiki/images/2/2b/Lewis.png" /> | <img width="50" height="50" alt="Kent" src="https://stardewvalleywiki.com/mediawiki/images/3/31/Linus.png" /> | <img width="50" height="50" alt="Kent" src="https://stardewvalleywiki.com/mediawiki/images/5/52/Marnie.png" /> | <img width="50" height="50" alt="Kent" src="https://stardewvalleywiki.com/mediawiki/images/d/da/Pam.png" /> | <img width="50" height="50" alt="Kent" src="https://stardewvalleywiki.com/mediawiki/images/7/7e/Pierre.png" /> | <img width="50" height="50" alt="Kent" src="https://stardewvalleywiki.com/mediawiki/images/1/1b/Robin.png" /> | <img width="50" height="50" alt="Kent" src="https://stardewvalleywiki.com/mediawiki/images/8/82/Willy.png" /> | <img width="50" height="50" alt="Kent" src="https://stardewvalleywiki.com/mediawiki/images/c/c7/Wizard.png" /> |
+| Lewis | Linus | Marnie | Pam | Pierre | Robin | Willy | Wizard |
+
+#### Stardew Valley Expanded Voters
+
+| | | | | | | | | | | 
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| <img width="50" height="50" alt="Claire" src="https://github.com/user-attachments/assets/10ab5e9a-4500-4934-a777-3f7675890710" /> | <img width="50" height="50" alt="Lance" src="https://github.com/user-attachments/assets/a66a2ea0-f835-4dc6-84f5-0a9ede876c73" /> | <img width="50" height="50" alt="Olivia" src="https://github.com/user-attachments/assets/4b014857-1061-49b0-8425-e4849f9200b3" /> | <img width="50" height="50" alt="Sophia" src="https://github.com/user-attachments/assets/83a3663f-db5b-4a55-9113-63a353a4d62f" /> | <img width="50" height="50" alt="Victor" src="https://github.com/user-attachments/assets/09a1c2ea-9097-4cd8-b0d2-9badb522cd0f" /> | <img width="50" height="50" alt="Andy" src="https://github.com/user-attachments/assets/774c948b-221f-44b5-b526-c1b40d63308d" /> | <img width="50" height="50" alt="Gunther" src="https://github.com/user-attachments/assets/921c9fc4-d44d-4131-9e0d-6f870573281c" /> | <img width="50" height="50" alt="Marlon" src="https://github.com/user-attachments/assets/795b796a-c627-49e9-a5bf-32728a94bff3" />| <img width="50" height="50" alt="Morris" src="https://github.com/user-attachments/assets/39b4bb16-6b5d-4957-98e4-0e6c85477c5a" />  | <img width="50" height="50" alt="Susan " src="https://github.com/user-attachments/assets/48876c4b-5961-4242-ad2d-cebc3d5abf47" /> |
+| Claire | Lance | Olivia | Sophia | Victor | Andy | Gunther | Marlon | Morris | Susan | 
+
 
 ## Checking the polls
 
 ## Election day
+The polling station is open all day in the Community Center if it's been restored, otherwise in a temporary Voting Office in town.
+
+Votes are counted overnight. 
+
+Win, and the Governor comes to swear you in. 
+Lose, and you can register for another run.
