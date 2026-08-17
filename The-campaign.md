@@ -17,10 +17,7 @@ The timeline below assumes the default 14-day campaign (see [Configuration](Conf
 
 ## Ways to win votes
 ### Voters
-The mod only counts voters that you can interact with as voters
-
-
-
+The mod only counts voters that you can interact with as voters. 
 
 #### Vanilla Voters 
 | | | | | | | | | | | 
