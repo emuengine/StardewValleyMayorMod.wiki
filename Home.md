@@ -1,5 +1,5 @@
 * [Getting started](Getting-started)
-* The election
-* Mayor in office
-* FAQ and troubleshooting
-* Modder reference
+* [The election](The-election)
+* [Mayor in office](Mayor-in-office)
+* [FAQ and troubleshooting](FAQ-and-troubleshooting)
+* [Modder reference](Modder-reference)
