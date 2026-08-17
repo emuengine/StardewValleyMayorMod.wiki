@@ -1,4 +1,4 @@
-* [Getting started](https://github.com/emuengine/StardewValleyMayorMod/wiki/Getting-started)
+* [Getting started](Getting-started)
 * The election
 * Mayor in office
 * FAQ and troubleshooting
