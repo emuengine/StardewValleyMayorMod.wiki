@@ -56,7 +56,7 @@ The mod only counts villagers that you can interact with as voters.
 Once you're a registered as a candidate the new "Polling Data" option appears when you use the telephone. You can call it to get a campaign status report from Marlon:
 
 - Whether you've debated the mayor yet.
-- How many voters have received leaflets.
+- How many voters have received [leaflets](Items).
 - How many voters you've canvassed.
 - How many villagers are currently planning to vote for you.
 
@@ -68,9 +68,21 @@ On election day itself the call will only give you a simple projection of whethe
 
 
 ## Election day
-The polling station is open all day in the Community Center if it's been restored, otherwise in a temporary Voting Office in town.
 
-Votes are counted overnight. 
+On the voting day the polling station will open in town. The polling station is open all day and the location depends on your Community Center progress.
 
-Win, and the Governor comes to swear you in. 
-Lose, and you can register for another run.
+- Community Center restored — the voting booths are set up inside the Community Center.
+<img width="400" height="300" alt="Screenshot 2026-08-17 221203" src="https://github.com/user-attachments/assets/d04cf987-9bc7-4b6f-b45d-4222cfc4826d" />
+
+- Community Center not completed — a temporary voting office building appears in town for the day.
+<img width="400" height="400" alt="Screenshot 2026-08-17 220840" src="https://github.com/user-attachments/assets/83fe10b9-5e1e-4f93-b2a8-8b6ba074c351" />
+
+There will be a voting sign in town pointing the way. The villager schedule will be updated for the day and will drop by the polling station during the day to cast their own ballots.
+
+Anyone (including you and any [farmhands]{Multiplayer) can vote:
+
+1. Talk to [Officer Mike](NPCs) at the security desk to receive a [Ballot](Items).
+2. Take the ballot to a voting booth and mark your chosen candidate.
+3. Drop the completed ballot into the ballot box.
+
+At the end of the day the votes are counted. You'll get the official result by mail the next morning. If you have won the Governor will come to swear you in the next day (see [Mayor in office](Mayor-in-office)). If you have lost you will be able to register for another run.
