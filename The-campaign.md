@@ -1,21 +1,3 @@
-## Campaign timeline
-
-The timeline below assumes the default 14-day campaign (see [Configuration](Configuration)). If election day would land on a festival, it's pushed back, and mail delivery can vary by a day.
-
-| Day | What happens |
-|---|---|
-| Day 0 | The Adventure Guild event where you agree to run for mayor. The election is scheduled 14 days out. |
-| Day 1 | Registration confirmation letter from Angela (S.V. Election Committee) with the election date. In multiplayer, farmhands get their own letter. |
-| Days 3 | Marlon's letter advising to talk with voters arrives including 20 Election Leaflets. Canvassing begins and the _Polling Data_ phone line is available. |
-| Days 5 | Marlon's letter mentioning old town council members are open to supporting your bid. |
-| Days 6 | Angela's letter announces the debate date. |
-| Days 10 | Marlon's letter he's convinced Gus to vote for you, and includes an [Election Sign](Items) to put up in town. |
-| Day 11 | Debate day which can be started by going into town. |
-| Day 13 | The "Voting is tomorrow" reminder letter is sent to every player. |
-| Day 14 | Election day and the voting booth is in the town. |
-| Day 15 | The official result arrives by mail. If you win go to town to start the ceremony. |
-
-
 ## Voters
 The mod only counts villagers that you can interact with as voters.
 
@@ -65,6 +47,23 @@ Once you're a registered as a candidate the new "Polling Data" option appears wh
 On election day itself the call will only give you a simple projection of whether you're on track to win or lose.
 
 <img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/f6b16bd3-fee7-4243-9b58-2fbc3965c8be" />
+
+## Campaign timeline
+
+The timeline below assumes the default 14-day campaign (see [Configuration](Configuration)). If election day would land on a festival, it's pushed back, and mail delivery can vary by a day.
+
+| Day | What happens |
+|---|---|
+| Day 0 | The Adventure Guild event where you agree to run for mayor. The election is scheduled 14 days out. |
+| Day 1 | Registration confirmation letter from Angela (S.V. Election Committee) with the election date. In multiplayer, farmhands get their own letter. |
+| Days 3 | Marlon's letter advising to talk with voters arrives including 20 Election Leaflets. Canvassing begins and the _Polling Data_ phone line is available. |
+| Days 5 | Marlon's letter mentioning old town council members are open to supporting your bid. |
+| Days 6 | Angela's letter announces the debate date. |
+| Days 10 | Marlon's letter he's convinced Gus to vote for you, and includes an [Election Sign](Items) to put up in town. |
+| Day 11 | Debate day which can be started by going into town. |
+| Day 13 | The "Voting is tomorrow" reminder letter is sent to every player. |
+| Day 14 | Election day and the voting booth is in the town. |
+| Day 15 | The official result arrives by mail. If you win go to town to start the ceremony. |
 
 
 ## Election day
