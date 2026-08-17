@@ -71,18 +71,20 @@ On election day itself the call will only give you a simple projection of whethe
 
 On the voting day the polling station will open in town. The polling station is open all day and the location depends on your Community Center progress.
 
-- Community Center restored — the voting booths are set up inside the Community Center.
-<img width="400" height="300" alt="Screenshot 2026-08-17 221203" src="https://github.com/user-attachments/assets/d04cf987-9bc7-4b6f-b45d-4222cfc4826d" />
+- _Community Center restored_ - The voting booths are set up inside the Community Center.
+- _Community Center not completed_ - A temporary voting office building appears in town for the day.
 
-- Community Center not completed — a temporary voting office building appears in town for the day.
-<img width="400" height="400" alt="Screenshot 2026-08-17 220840" src="https://github.com/user-attachments/assets/83fe10b9-5e1e-4f93-b2a8-8b6ba074c351" />
+<img width="400" height="300" alt="CC restored" src="https://github.com/user-attachments/assets/d04cf987-9bc7-4b6f-b45d-4222cfc4826d" />
+<img width="300" height="300" alt="CC in ruins" src="https://github.com/user-attachments/assets/83fe10b9-5e1e-4f93-b2a8-8b6ba074c351" />
 
 There will be a voting sign in town pointing the way. The villager schedule will be updated for the day and will drop by the polling station during the day to cast their own ballots.
 
-Anyone (including you and any [farmhands]{Multiplayer) can vote:
+Anyone (including you and any [farmhands](Multiplayer) can vote:
 
 1. Talk to [Officer Mike](NPCs) at the security desk to receive a [Ballot](Items).
 2. Take the ballot to a voting booth and mark your chosen candidate.
 3. Drop the completed ballot into the ballot box.
+
+<img width="300" height="300" alt="Screenshot 2026-08-17 221338" src="https://github.com/user-attachments/assets/563c21f8-bd12-459f-a4af-13c1f28ed1cb" />
 
 At the end of the day the votes are counted. You'll get the official result by mail the next morning. If you have won the Governor will come to swear you in the next day (see [Mayor in office](Mayor-in-office)). If you have lost you will be able to register for another run.
