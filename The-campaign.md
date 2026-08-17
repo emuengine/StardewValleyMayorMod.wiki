@@ -38,6 +38,19 @@ The mod only counts voters that you can interact with as voters.
 
 
 ## Checking the polls
+Once you're a registered as a candidate the new "Polling Data" option appears when you use the telephone. You can call it to get a campaign status report from Marlon:
+
+- Whether you've debated the mayor yet.
+- How many voters have received leaflets.
+- How many voters you've canvassed.
+- How many villagers are currently planning to vote for you.
+
+<img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/cd121eb7-b82c-4bf1-8f45-c8694bbe23a9" />
+
+On election day itself the call will only give you a simple projection of whether you're on track to win or lose.
+
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/f6b16bd3-fee7-4243-9b58-2fbc3965c8be" />
+
 
 ## Election day
 The polling station is open all day in the Community Center if it's been restored, otherwise in a temporary Voting Office in town.
