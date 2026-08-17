@@ -33,6 +33,7 @@ The mod only counts villagers that you can interact with as voters.
 
 <img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/3f59104d-fea9-4571-8d28-93bba1d446f2" />
 
+The full mechanics for how voting works are explained [here](How-voting-works)
 
 ## Checking the polls
 Once you're a registered as a candidate the new "Polling Data" option appears when you use the telephone. You can call it to get a campaign status report from Marlon:
