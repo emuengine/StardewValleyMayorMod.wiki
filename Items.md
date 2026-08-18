@@ -11,6 +11,8 @@ Sent in the [mail](The-campaign#campaign-timeline) from Marlon.  The leaflets ca
 ### Election Sign 
 ID - (BC)EmuEngine.MayorModCP_ElectionSign
 
+<img width="64" height="96" alt="image" src="https://github.com/user-attachments/assets/daddff01-07bc-472f-9440-b8873ff1c9b0" />
+
 
 _"Sign for elections"_
 
