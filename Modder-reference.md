@@ -1,3 +1,5 @@
+Some useful reference material for modders if you want to build compatibility with the MayorMod. Normal players don't need anything from this page unless you're just curious I suppose.
+
 ## Mod IDs
 
 | Component | Unique ID |
