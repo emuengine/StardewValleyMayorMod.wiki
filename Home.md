@@ -4,6 +4,7 @@
 ### [Getting started](Getting-started)
 ### [The campaign](The-campaign)
 ### [Mayor in office](Mayor-in-office)
+### [Compatibility](Compatibility)
 ### [Multiplayer](Multiplayer)
 ### [FAQ and troubleshooting](FAQ-and-troubleshooting)
 ### [Modder reference](Modder-reference)
