@@ -8,3 +8,5 @@
 | ManorHouseIntroEvent | EmuEngine.MayorModCP_ManorHouse | Marlon shows the farmer around the new Town hall |
 | TreePlantingEvent | EmuEngine.MayorModCP_ManorHouse | Penny gets the new mayor to help her class with a tree planting ceremony | 
 | MarnieLewisLiving | AnimalShop | Lewis is living with Marnie but is sad about the election result |
+
+Council events are found [here](Council-Meetings)
