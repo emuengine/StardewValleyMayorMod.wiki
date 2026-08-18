@@ -36,7 +36,20 @@ These Ids are prefixed with "EmuEngine.MayorModCP_CouncilMeetingPlanned" to get 
 | TownRoads | Meeting about adding more roads. |
 | TownSecurity | Meeting about town security and adding Officer Mike as a guard on the mines. |
 
+
 ## Harmony Patches
+So I have a Harmony Handler for patching various methods in SDV. It's probably useful to know the random behaviors I'm changing. They are all prefix patches.
+
+| Patch | Description|
+|---|---|
+| DecoratableLocation.IsFloorableOrWallpaperableTile | I made life difficult for myself and I wanted to be able to use the flooring/wallpaper I already had in the Town Hall. This basically checks for that tileset so we can make the Town Hall decoratable and I get to have and eat my cake. |
+| DecoratableLocation_ReadWallpaperAndFloorTileData | Add missing wallpaper vectors for mayormod tileset. Also part of the above. |
+| NPC.TryLoadSchedule | Allows me to load a custom schedule key for voting day. The key is "VotingDay". |
+| ParsedItemData.GetTexture | Intercepts texture retrieval process and provides a custom texture. Basically used to get the gold statues to look like your farmer. |
+| Furniture.checkForAction | Makes the gold statue interactable so you can set the texture. |
+| StardewValley.Object.placementAction | Specific check for EmuEngine.MayorModCP_ManorHouseBasement location so the staircase warps you to the vanilla basement. Compatibility with Nullnnow.MS-Offerings. |
+| SpecialOrder.GetDaysLeft | Sets it so Strategic Reserve special order never runs out of days and always set to 100. |
+
 
 ## Custom event commands
 So I spent quite a long time on that first event getting Gil to walk. These are the custom event commands that I had to make to do that. This is mostly because removing tiles in an event doesn't put them back after. It also has issues with animated tiles. I dunno they may be handy in other event scripts. 
