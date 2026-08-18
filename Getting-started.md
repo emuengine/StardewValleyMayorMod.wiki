@@ -24,8 +24,8 @@ The mod begins with an event at the _Adventure Guild_. Visit the guild when all 
 - It's not a festival day.
 - You're the host of the game.
 
-If you _agree_ to run for mayor - You're registered as a candidate and you will get a confirmation letter about your [campaign](The-campaign) the next day. The election date is 14 days later skipping festivals by [default](Configuration).
+If you _agree_ to run for mayor - You're registered as a candidate and you will get a letter the next day from the election committee. The election [campaign](The-campaign) runs for [14 days](Configuration) (skipping festivals).
 
-If you _decline_ to run for mayor - Marlon will ask you again a year later in the Adventure Guild.
+If you _decline_ to run for mayor - Marlon will ask you to run again next year in the Adventure Guild.
 
-[Multiplayer](Multiplayer) note - Only the **host** farmer can actually run for mayor. Farmhands can vote on election day however and get their own mail about the election.
+[Multiplayer](Multiplayer) note - Only the **host** farmer can actually run for mayor. Farmhands are able vote but they are not able run for mayor.
