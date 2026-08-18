@@ -39,3 +39,11 @@ These Ids are prefixed with "EmuEngine.MayorModCP_CouncilMeetingPlanned" to get 
 ## Harmony Patches
 
 ## Custom event commands
+So I spent quite a long time on that first event getting Gil to walk. These are the custom event commands that I had to make to do that. This is mostly because removing tiles in an event doesn't put them back after. It also has issues with animated tiles. I dunno they may be handy in other event scripts. 
+
+| Command | Parameters | Description |
+|---|---|---|
+| emuEngineMayorMod_storeMapTile | <layer> <x> <y> <storageKey> | Stores the tile object from a position. This works for animated tiles. |
+| emuEngineMayorMod_retrieveMapTile | <layer> <x> <y> <storageKey> [deleteOnRetrieve] | Restores a previously stored tile to a position. |
+| emuEngineMayorMod_clearDialogueEvent | <topicId> | Removes a conversation topic from activeDialogueEvents & previousActiveDialogueEvents. |
+| emuEngineMayorMod_clearSeenEvent | <eventId> | Removes an event Id from the farmers eventsSeen list so it can replay. |
