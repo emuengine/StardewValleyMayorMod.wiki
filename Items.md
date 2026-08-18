@@ -4,7 +4,7 @@
 
 _"Describes your policies as mayor"_
 
-Sent in the mail from [Marlon](The-campaign#campaign-timeline).  The leaflets can be given out to all of the [voters](https://github.com/emuengine/StardewValleyMayorMod/wiki/The-campaign#voters) during the election. Each leaflet adds one voting point to that a villager's chance to vote for you.
+Sent in the [mail](The-campaign#campaign-timeline) from Marlon.  The leaflets can be given out to all of the [voters](https://github.com/emuengine/StardewValleyMayorMod/wiki/The-campaign#voters) during the election. Each leaflet adds one voting point to that a villager's chance to vote for you.
 
 
 ### Election Sign 
@@ -13,7 +13,7 @@ Sent in the mail from [Marlon](The-campaign#campaign-timeline).  The leaflets ca
 
 _"Sign for elections"_
 
-Sent in the mail from [Marlon](The-campaign#campaign-timeline) when he gets Gus to vote for you. This sign can be put up in the town to encourage people to vote for you.
+Sent in the [mail](The-campaign#campaign-timeline) from Marlon when he gets Gus to vote for you. This sign can be put up in the town to encourage people to vote for you.
 
 
 ### Ballot 
