@@ -43,7 +43,7 @@ So I have a Harmony Handler for patching various methods in SDV. It's probably u
 | Patch | Description|
 |---|---|
 | DecoratableLocation.IsFloorableOrWallpaperableTile | I made life difficult for myself and I wanted to be able to use the flooring/wallpaper I already had in the Town Hall. This basically checks for that tileset so we can make the Town Hall decoratable and I get to have and eat my cake. |
-| DecoratableLocation_ReadWallpaperAndFloorTileData | Add missing wallpaper vectors for mayormod tileset. Also part of the above. |
+| DecoratableLocation.ReadWallpaperAndFloorTileData | Add missing wallpaper vectors for mayormod tileset. Also part of the above. |
 | NPC.TryLoadSchedule | Allows me to load a custom schedule key for voting day. The key is "VotingDay". |
 | ParsedItemData.GetTexture | Intercepts texture retrieval process and provides a custom texture. Basically used to get the gold statues to look like your farmer. |
 | Furniture.checkForAction | Makes the gold statue interactable so you can set the texture. |
