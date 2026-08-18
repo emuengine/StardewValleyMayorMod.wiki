@@ -43,7 +43,7 @@ So I spent quite a long time on that first event getting Gil to walk. These are 
 
 | Command | Parameters | Description |
 |---|---|---|
-| emuEngineMayorMod_storeMapTile | <layer> <x> <y> <storageKey> | Stores the tile object from a position. This works for animated tiles. |
-| emuEngineMayorMod_retrieveMapTile | <layer> <x> <y> <storageKey> [deleteOnRetrieve] | Restores a previously stored tile to a position. |
-| emuEngineMayorMod_clearDialogueEvent | <topicId> | Removes a conversation topic from activeDialogueEvents & previousActiveDialogueEvents. |
-| emuEngineMayorMod_clearSeenEvent | <eventId> | Removes an event Id from the farmers eventsSeen list so it can replay. |
+| emuEngineMayorMod_storeMapTile | layer x y storageKey | Stores the tile object from a position. This works for animated tiles. |
+| emuEngineMayorMod_retrieveMapTile | layer x y storageKey deleteOnRetrieve | Restores a previously stored tile to a position. deleteOnRetrieve  is optional |
+| emuEngineMayorMod_clearDialogueEvent | topicId | Removes a conversation topic from activeDialogueEvents & previousActiveDialogueEvents. |
+| emuEngineMayorMod_clearSeenEvent | eventId | Removes an event Id from the farmers eventsSeen list so it can replay. |
