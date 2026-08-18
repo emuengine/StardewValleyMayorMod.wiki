@@ -1,0 +1,46 @@
+## Becoming mayor
+
+The day after winning the election you will get a letter with the official result. Marlon will also send you a congratulation and the [Mayor Suit Jacket](Items). If you enter the town the event will begin and and the Governor will swear you in as the new Mayor of Pelican Town.
+
+<img width="377" height="213" alt="image" src="https://github.com/user-attachments/assets/ab4db9aa-5f27-4ea6-86fe-5f4b4ee4750f" />
+
+
+## Town Hall
+
+Lewis will move out of the manor house and move in with Marnie (along with his purple shorts). The manor house will be renovated back to being the town hall building. This process will take a day. 
+
+Once completed the town hall will have the following services: 
+- Ledger book - managing multiplayer money.
+- Lost and found - recover lost items.
+- Divorce book - You gotta marry them all.
+- Deeds records - Used in ([SVE](Compatibility)) for adding Grandpa's farm.
+- Mayor's desk - Allows you to plan council meetings.
+
+The building also now allows you to personalize the walls and floors to whatever you like (if Joja blue isn't your thing 😛).
+
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/bbe3f0fd-3178-4e30-9f47-0922760b995b" />
+
+The basement is also cleared out and you can put whatever you want in there. The fridge needed for "The Mysterious Qi" quest is now moved to a mini fridge in the basement.
+
+<img width="954" height="388" alt="image" src="https://github.com/user-attachments/assets/7d15590a-d684-4a31-8be6-941423d3d490" />
+
+The pictures stuck to the wall on the right allow you to [reset](Reset-the-mod) the mod if you no longer want to be mayor
+
+## Council Meetings
+
+Now that you're mayor you can enact some changes in Pelican town. This is done through the [council meetings](Council-Meetings). The council meetings are chosen from the menu when you select the Mayor's desk. The first council meeting is an introduction meeting and after that you will be asked to decide on certain issues for the town.
+
+The council meetings available are:
+- Intro council meeting.
+- Public safety and security issues.
+- Saloon licensing.
+- Tidy town initiative.
+- Clean river initiative.
+- Road infrastructure improvement.
+- Strategic supply reserve.
+
+Once a meeting is chosen it will take place the following [Thursday](Configuration)
+
+## Events
+
+There are also other [events](Events) that may happen while mayor but these are currently of a random nature when entering the Town Hall.
