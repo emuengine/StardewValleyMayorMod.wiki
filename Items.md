@@ -1,4 +1,5 @@
 ### Election Leaflet 
+ID - (O)EmuEngine.MayorModCP_Leaflet
 
 <img width="64" height="64" alt="Leaflet" src="https://github.com/user-attachments/assets/c4e9dd39-9fbd-4416-9bf3-f20013808554" />
 
@@ -8,6 +9,7 @@ Sent in the [mail](The-campaign#campaign-timeline) from Marlon.  The leaflets ca
 
 
 ### Election Sign 
+ID - (BC)EmuEngine.MayorModCP_ElectionSign
 
 <img width="48" height="96" alt="ElectionSign" src="https://github.com/user-attachments/assets/b8f37270-6f2f-49ca-bde8-f50c0ea38a70" />
 
@@ -17,15 +19,25 @@ Sent in the [mail](The-campaign#campaign-timeline) from Marlon when he gets Gus 
 
 
 ### Ballot 
+ID - (O)EmuEngine.MayorModCP_Ballot
 
+ID (Used) - (O)EmuEngine.MayorModCP_BallotUsed
+ 
 <img width="64" height="64" alt="Ballot" src="https://github.com/user-attachments/assets/e2875f58-4219-4543-9041-3847919d23d3" />
 
 _"Ballot slip used for voting"_
 
 Acquired from Officer Mike and is used in the voting booth to vote for the Mayor.
 
+### Mayor Suit Jacket 
+ID - (S)EmuEngine.MayorModCP_MayorSuitJacket
+
+<img width="64" height="64" alt="MayorSuitJacket" src="https://github.com/user-attachments/assets/a300e5a3-e4a1-4338-9368-f2a861a0883a" />
+
+Mayor Suit Jacket is a jackey you can wear with the golden mayoral chain.
 
 ### Gold Mayor Statue 
+ID - (F)EmuEngine.MayorModCP_GoldStatue
 
 <img width="128" height="128" alt="Gold Mayor Statue" src="https://github.com/user-attachments/assets/81d1c7ad-5967-4f18-b88f-1ff962217117" />
 
