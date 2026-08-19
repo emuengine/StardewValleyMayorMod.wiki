@@ -2,6 +2,16 @@ The council meetings are meeting of the town council where the mayor can decide 
 
 <img width="800" height="350" alt="image" src="https://github.com/user-attachments/assets/7d3860ef-4ea7-434f-af09-f6f507dc0d7c" />
 
+## Table of contents
+- [Intro council meeting.](#intro-council-meeting)
+- [Public safety and security issues.](#public-safety-and-security-issues)
+- [Saloon licensing.](#saloon-licensing)
+- [Tidy town initiative.](#tidy-town-initiative)
+- [Clean river initiative.](#clean-river-initiative)
+- [Road infrastructure improvement.](#road-infrastructure-improvement)
+- [Strategic supply reserve.](#strategic-supply-reserve)
+
+
 
 ## Intro council meeting.
 ### Description
