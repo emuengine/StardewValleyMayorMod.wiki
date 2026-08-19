@@ -10,5 +10,6 @@ _Ever dreamed of running Pelican Town your way? Now you can run for mayor of Pel
 ### [Mayor in office](Mayor-in-office)
 ### [Compatibility](Compatibility)
 ### [Multiplayer](Multiplayer)
+### [Localisation](Localisation)
 ### [FAQ and troubleshooting](FAQ-and-troubleshooting)
 ### [Modder reference](Modder-reference)
