@@ -77,9 +77,15 @@ In the agenda this week is the upgrade of the towns roads. There are look of are
 ### Outcome
 -Roads Added to town
 ### Road changes
+#### Vanilla roads changes
 <img width="400" height="350" alt="image" src="https://github.com/user-attachments/assets/bfbc1a77-7491-4ad0-bc88-e55a3ff97322" />
 
 <img width="400" height="350" alt="image" src="https://github.com/user-attachments/assets/75ea662e-3ef8-421d-b392-2bffb34b5a06" />
+
+#### Stardew Valley Expanded roads changes
+<img width="400" height="350" alt="image" src="https://github.com/user-attachments/assets/748dad4c-36ce-4798-baad-5946b72307cf" />
+
+<img width="400" height="350" alt="image" src="https://github.com/user-attachments/assets/34203db4-3141-4ada-9e8d-9b12443bf03f" />
 
 
 ## Strategic supply reserve.
