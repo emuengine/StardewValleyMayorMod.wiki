@@ -17,5 +17,6 @@
 - [Configuration](Configuration)
 - [Compatibility](Compatibility)
 - [Multiplayer](Multiplayer)
+- [Localisation](Localisation)
 - [FAQ / Troubleshooting](FAQ-and-Troubleshooting)
 - [Modder Reference](Modder-Reference)
