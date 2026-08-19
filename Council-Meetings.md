@@ -68,8 +68,8 @@ The council members have noticed that the town is filled with a lot of rubbish a
 
 
 ## Clean river initiative.
-Following on from the tidy town initiative it is mentioned that willy has been saying the the rivers are also filled with trash and his fishing lines keep snagging. They want to solve this by extend the clean up effort to the rivers
 ### Description
+Following on from the tidy town initiative it is mentioned that willy has been saying the the rivers are also filled with trash and his fishing lines keep snagging. They want to solve this by extend the clean up effort to the rivers.
 ### Outcome
 - Rubbish removed from rivers. Chance of finding trash when fishing is now 0.01f
 
