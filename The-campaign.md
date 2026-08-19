@@ -1,3 +1,12 @@
+## Table of contents
+- [Voters](#voters)
+  * [Vanilla Voters](#vanilla-voters)
+  * [Stardew Valley Expanded Voters](#stardew-valley-expanded-voters)
+- [Ways to win votes](#ways-to-win-votes)
+- [Checking the polls](#checking-the-polls)
+- [Campaign timeline](#campaign-timeline)
+- [Election day](#election-day)
+
 ## Voters
 The mod only counts villagers that you can interact with as voters.
 
