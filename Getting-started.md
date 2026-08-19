@@ -24,6 +24,9 @@ The mod begins with an event at the _Adventure Guild_. Visit the guild when all 
 - It's not a festival day.
 - You're the host of the game.
 
+<img width="250" height="250" alt="image" src="https://github.com/user-attachments/assets/b5b0f4ea-851b-4aed-a69a-2d43aa5961d6" />
+
+
 If you _agree_ to run for mayor - You're registered as a candidate and you will get a letter the next day from the election committee. The election [campaign](The-campaign) runs for [14 days](Configuration) (skipping festivals).
 
 If you _decline_ to run for mayor - Marlon will ask you to run again next year in the Adventure Guild.
