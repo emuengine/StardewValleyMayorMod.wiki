@@ -73,9 +73,13 @@ Following on from the tidy town initiative it is mentioned that willy has been s
 
 ## Road infrastructure improvement.
 ### Description
+In the agenda this week is the upgrade of the towns roads. There are look of areas the are mostly dirt paths. George has been having a hard time getting around town lately. The request is to improve the road infrastructure in the town.
 ### Outcome
 -Roads Added to town
-### Road diff for Vanilla and SVE
+### Road changes
+<img width="400" height="350" alt="image" src="https://github.com/user-attachments/assets/bfbc1a77-7491-4ad0-bc88-e55a3ff97322" />
+
+<img width="400" height="350" alt="image" src="https://github.com/user-attachments/assets/75ea662e-3ef8-421d-b392-2bffb34b5a06" />
 
 
 ## Strategic supply reserve.
