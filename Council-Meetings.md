@@ -1,4 +1,7 @@
-(This needs work)
+The council meetings are meeting of the town council where the mayor can decide on changes that can be made to the town. The meetings are scheduled by using the mayor desk and selecting the next meeting topic. The meetings will take place on Thursday by default. The meeetings start when you enter the Town Hall.
+
+<img width="800" height="350" alt="image" src="https://github.com/user-attachments/assets/7d3860ef-4ea7-434f-af09-f6f507dc0d7c" />
+
 
 ## Intro council meeting.
 ### Description
@@ -16,7 +19,7 @@ This is the first council meeting where the councilors will introduce their role
 Marlon is concerned about the security of the town. There are monsters getting out of the mines and attacking people. The suggestion is to hire a security guard to guard the entrance to the mines.
 ### Outcome
 - Officer Mike will now guard the mines.
-- The player wont lose stuff if they pass out in the mines.
+- The player wont lose gold if they pass out after dark.
 ### Officer mike pathing
 #### Vanilla pathing
 
