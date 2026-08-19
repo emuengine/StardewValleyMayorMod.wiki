@@ -8,7 +8,7 @@
 - [How Voting Works](How-Voting-Works)
 
 ### Mayoral term
-- [In Office](Mayor-in-office)
+- [Mayor In Office](Mayor-in-office)
 - [Council Meetings](Council-Meetings)
 - [Events](Events)
 
