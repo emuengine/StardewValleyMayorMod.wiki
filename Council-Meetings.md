@@ -7,16 +7,46 @@ This is the first council meeting where the councilors will introduce their role
 - Gus - business & cultural affairs
 - Penny - education
 - Maru - health & science
-
 ### Outcome
 - Unlocks other council meetings 
 
+
 ## Public safety and security issues.
 ### Description
+Marlon is concerned about the security of the town. There are monsters getting out of the mines and attacking people. The suggestion is to hire a security guard to guard the entrance to the mines.
 ### Outcome
 - Officer Mike will now guard the mines.
 - The player wont lose stuff if they pass out in the mines.
 ### Officer mike pathing
+#### Vanilla pathing
+
+| Time | Location | Tile | Facing |
+|---|---|---|---|
+| 6:00pm | Mountain | (57, 6) | down |
+| 8:00pm | Mine | (20, 4) | down |
+| 9:00pm | Mountain | (57, 6) | down |
+| 10:00pm | Mine | (20, 4) | down |
+| 11:30pm | Mine | (12, 7) | right |
+| 1:00am | Mountain | (57, 6) | down |
+
+<img width="300" height="280" alt="image" src="https://github.com/user-attachments/assets/84ddd1b8-26a7-4750-bf84-281037ffc7f1" />
+
+<img width="300" height="280" alt="image" src="https://github.com/user-attachments/assets/4195a194-9345-4eb9-8e0e-87f022568dc9" />
+
+#### Stardew Valley Expanded pathing
+
+| Time | Location | Tile | Facing |
+|---|---|---|---|
+| 6:00pm | Custom_AdventurerSummit | (17, 17) | down |
+| 8:00pm | Mine | (20, 4) | down |
+| 9:00pm | Custom_AdventurerSummit | (23, 17) | down |
+| 10:00pm | Mine | (20, 4) | down |
+| 11:30pm | Mine | (12, 7) | right |
+| 1:00am | Custom_AdventurerSummit | (17, 17) | down |
+
+<img width="300" height="280" alt="image" src="https://github.com/user-attachments/assets/e52d8177-d4ae-45a6-80a0-d52a543c8304" />
+
+
 
 ## Saloon licensing.
 ### Description
@@ -33,9 +63,9 @@ The council members have noticed that the town is filled with a lot of rubbish a
 - Cleans town using the Bear cleanup code.
 - Unlocks other Clean river initiative.
 
+
 ## Clean river initiative.
 Following on from the tidy town initiative it is mentioned that willy has been saying the the rivers are also filled with trash and his fishing lines keep snagging. They want to solve this by extend the clean up effort to the rivers
-
 ### Description
 ### Outcome
 - Rubbish removed from rivers. Chance of finding trash when fishing is now 0.01f
@@ -47,8 +77,20 @@ Following on from the tidy town initiative it is mentioned that willy has been s
 -Roads Added to town
 ### Road diff for Vanilla and SVE
 
+
 ## Strategic supply reserve.
 ### Description
+Due to the news of the devastating flooding in Lilly Valley the council members are worried about Pelicans town own preparedness in case of a disaster. The ideas is brought up to create a strategic reserve of resource in case of disasters. If the mayor agrees to this then Maru will offer to clean out the extra room in the basement for storages of the strategic reserves. This will take a day to be cleaned up and then Maru will send a mail saying its ready.
+
+<img width="950" height="700" alt="image" src="https://github.com/user-attachments/assets/a4d31ebe-5d28-45e6-b959-cc97f113acb8" />
+
+ In the new room there will be a box where you can put the items for the strategic reserve.
+- 100 vegetables
+- 200 hardwood
+- 50 torches
+- ~~500 stone~~
+- ~~50 copper bars~~
+- ~~5 life elixirs~~
 ### Outcome
 - Get mail from governor.
-- Prevents disaster event.
+- ~~Prevents disaster event.~~
