@@ -1,0 +1,1 @@
+Come ask questions, chat, and get early looks at future updates on the [Mayor Mod Discord](https://discord.gg/qr2rPWzs6r)
