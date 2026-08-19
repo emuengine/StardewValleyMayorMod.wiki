@@ -7,8 +7,8 @@
 - [The Campaign](The-Campaign)
 - [How Voting Works](How-Voting-Works)
 
-### After you win
-- [Mayor-in-office](Mayor-in-office)
+### Mayoral term
+- [In Office](Mayor-in-office)
 - [Council Meetings](Council-Meetings)
 - [Events](Events)
 
