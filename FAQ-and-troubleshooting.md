@@ -15,7 +15,7 @@ Please check that your Content Patcher and SMAPI versions are up to date. If you
 Votes are counted based on popularity. If you have a lot of hearts with many villagers you will probably do alright in the election. It also helps to talk to the villagers about your plans for mayor, give out leaflets and debate with Lewis. If you call Marlon on the phone he will give you a breakdown of your polling data. Details can be found [here](The-campaign#ways-to-win-votes)
 
 ## How do I get the gold statue?
-Melt down [Lewis' one](Items) with the furnace and wait a day.
+Melt down [Lewis' one](Items#gold-mayor-statue) with the furnace and wait a day.
 
 ## How does multiplayer work?
 If it's a multiplayer game then only the host can become mayor. Also most of the events are only seen by the host. This may change in the future. Farmhands can vote however.
