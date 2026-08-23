@@ -13,7 +13,7 @@ The complete set of requirements are:
 
 <img width="500" height="100" alt="image" src="https://github.com/user-attachments/assets/ceb40157-9fbf-4869-b0dd-e8c57f20f1f9" />
 
-If you're still having issues feel free to start a post and I'll do what I can to help.
+If you're still having issues feel free to start a post, share your [log](https://smapi.io/log/) and I'll do what I can to help.
 
 
 ## How do I get elected?
