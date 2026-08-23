@@ -36,9 +36,15 @@ Yes you can. Marlon will ask you again in a follow-up event the next year at the
 ## How do I check if I'm going to win?
 Use any telephone and call ["Polling Data"](The-campaign#checking-the-polls). This will give a full report.
 
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/46c610ba-7625-4b56-a675-e702d482e48e" />
+
+
 
 ## I'm doing "The Mysterious Qi" quest and I don't know where Lewis' fridge is?
-If you're the mayor then its in the basement of the Town Hall and is now a mini-fridge. It uses the same action code as the original so it should act the same/
+If you're the mayor then its in the basement of the Town Hall and is now a mini-fridge. It uses the same action code as the original so it should act the same.
+
+<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/fe89268f-7b8a-4911-9289-cbd05aa6144a" />
+
 
 
 ## The Mayor's desk says a meeting is already planned
@@ -48,6 +54,8 @@ Only one council meeting can be planned at a time.
 ## How do I resign / reset the mod?
 There are two ways:
 1. Interact with the old photos on the wall in the Town Hall basement and confirm. The mod resets after sleep.
+<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/37943f61-83d1-4ceb-92f4-9b40e1730df9" />
+
 2. Using the SMAPI console run this
 ```
 MayorModReset
