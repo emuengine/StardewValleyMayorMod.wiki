@@ -55,16 +55,16 @@ The timeline below assumes the default 14-day campaign (see [Configuration](Conf
 
 | Day | What happens |
 |---|---|
-| Day 0 | The Adventure Guild event where you agree to run for mayor. The election is scheduled 14 days out. |
-| Day 1 | Registration confirmation letter from Angela (S.V. Election Committee) with the election date. In multiplayer, farmhands get their own letter. |
-| Day 3 | Marlon's letter advising to talk with voters arrives including 20 Election Leaflets. Canvassing begins and the _Polling Data_ phone line is available. |
-| Day 5 | Marlon's letter mentioning old town council members are open to supporting your bid. |
-| Day 6 | Angela's letter announces the debate date. |
-| Day 10 | Marlon's letter he's convinced Gus to vote for you, and includes an [Election Sign](Items) to put up in town. |
-| Day 11 | Debate day which can be started by going into town. |
-| Day 13 | The "Voting is tomorrow" reminder letter is sent to every player. |
-| Day 14 | Election day and the voting booth is in the town. |
-| Day 15 | The official result arrives by mail. If you win go to town to start the ceremony. |
+| 0 | The Adventure Guild event where you agree to run for mayor. The election is scheduled 14 days out. |
+| 1 | Registration confirmation letter from Angela (S.V. Election Committee) with the election date. In multiplayer, farmhands get their own letter. |
+| 3 | Marlon's letter advising to talk with voters arrives including 20 Election Leaflets. Canvassing begins and the _Polling Data_ phone line is available. |
+| 5 | Marlon's letter mentioning old town council members are open to supporting your bid. |
+| 6 | Angela's letter announces the debate date. |
+| 10 | Marlon's letter he's convinced Gus to vote for you, and includes an [Election Sign](Items) to put up in town. |
+| 11 | Debate day which can be started by going into town. |
+| 13 | The "Voting is tomorrow" reminder letter is sent to every player. |
+| 14 | Election day and the voting booth is in the town. |
+| 15 | The official result arrives by mail. If you win go to town to start the ceremony. |
 
 
 ## Election day
