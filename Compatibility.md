@@ -9,6 +9,7 @@
 | [Law & Order SV](https://www.nexusmods.com/stardewvalley/mods/23979) | [Partial](Compatibility/#law--order-sv-partial) |
 | Marnie x Marlon | Requested |
 | Pelican Town Municipal - Custom NPC | Requested |
+| Sword and Sorcery - A Fantasy Expansion for East Scarp | Requested |
 
 
 ## Compatibility Details
