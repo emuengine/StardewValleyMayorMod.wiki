@@ -21,7 +21,7 @@ Votes are counted based on popularity. If you have a lot of hearts with many vil
 Melt down [Lewis' one](Items#gold-mayor-statue) with the furnace and wait a day.
 
 ## How does multiplayer work?
-If it's a multiplayer game then only the host can become mayor. Also most of the events are only seen by the host. This may change in the future. Farmhands can vote however.
+If it's a [multiplayer](multiplayer) game then only the host can become mayor. Also most of the events are only seen by the host. This may change in the future. Farmhands can vote however.
 
 
 ## Does this work on mobile?
