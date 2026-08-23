@@ -10,6 +10,8 @@
 | Marnie x Marlon | Requested |
 | Pelican Town Municipal - Custom NPC | Requested |
 | Sword and Sorcery - A Fantasy Expansion for East Scarp | Requested |
+| The Ranch Expansion Marnie and Jas | Requested|
+| Marnie Deserves Better | Requested|
 
 
 ## Compatibility Details
