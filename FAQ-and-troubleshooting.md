@@ -51,7 +51,7 @@ If you're the mayor then its in the basement of the Town Hall and is now a mini-
 
 
 ## The Mayor's desk says a meeting is already planned
-Only one council meeting can be planned at a time. The default is every Thursday but can be changed with [GMCM](configuration)
+Only one council meeting can be planned at a time. The default is every Thursday but can be changed with [GMCM](configuration#council-meeting-days-meetingdays)
 
 
 ## How do I resign / reset the mod?
