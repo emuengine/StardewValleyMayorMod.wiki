@@ -25,7 +25,7 @@ The mod only counts villagers that you can interact with as voters.
 
 - Canvassing - While campaigning you can talk to villagers about the election. Canvassing a villager helps move them towards voting for you. Try to speak to everyone in town before election day.
 
-- Election Leaflets - You will receive Election Leaflets describing your policies. Hand them to villagers like a gift. Each voter who received a leaflet is more likely to vote for you.
+- Election Leaflets - You will receive [Election Leaflets](Items#election-leaflet) describing your policies. Hand them to villagers like a gift. Each voter who received a leaflet is more likely to vote for you.
 
 - Campaign support - Marlon is your campaign manager and is working behind the scenes on your behalf. His efforts can help win you a vote or two so keep an eye on your mailbox.
 
@@ -57,10 +57,10 @@ The timeline below assumes the default 14-day campaign (see [Configuration](Conf
 |---|---|
 | 0 | The Adventure Guild event where you agree to run for mayor. The election is scheduled 14 days out. |
 | 1 | Registration confirmation letter from Angela (S.V. Election Committee) with the election date. In multiplayer, farmhands get their own letter. |
-| 3 | Marlon's letter advising to talk with voters arrives including 20 Election Leaflets. Canvassing begins and the _Polling Data_ phone line is available. |
+| 3 | Marlon's letter advising to talk with voters arrives including 20 [Election Leaflets](Items#election-leaflet). Canvassing begins and the _Polling Data_ phone line is available. |
 | 5 | Marlon's letter mentioning old town council members are open to supporting your bid. |
 | 6 | Angela's letter announces the debate date. |
-| 10 | Marlon's letter he's convinced Gus to vote for you, and includes an [Election Sign](Items) to put up in town. |
+| 10 | Marlon's letter he's convinced Gus to vote for you, and includes an [Election Sign](Items#election-sign) to put up in town. |
 | 11 | Debate day which can be started by going into town. |
 | 13 | The "Voting is tomorrow" reminder letter is sent to every player. |
 | 14 | Election day and the voting booth is in the town. |
