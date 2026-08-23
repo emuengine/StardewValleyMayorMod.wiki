@@ -7,6 +7,9 @@
 | [Little Red School House](https://www.nexusmods.com/stardewvalley/mods/9695) | Supported |
 | [Money Sinks - Dark Offerings](https://www.nexusmods.com/stardewvalley/mods/45404) | [Supported](Compatibility/#money-sinks---dark-offerings) |
 | [Law & Order SV](https://www.nexusmods.com/stardewvalley/mods/23979) | [Partial](Compatibility/#law--order-sv-partial) |
+| Marnie x Marlon | Requested |
+| Pelican Town Municipal - Custom NPC | Requested |
+
 
 ## Compatibility Details
 While most of the compatibility  updates are just dialogue changes (i.e. Lewis -> you) there are some more specific compatibility handling code on certain mods.
