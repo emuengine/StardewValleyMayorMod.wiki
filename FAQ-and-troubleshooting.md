@@ -11,6 +11,8 @@ The complete set of requirements are:
 - Please check that your Content Patcher and SMAPI versions are up to date.
 - Also check that both the content pack and main mod are installed properly and are the same version.
 
+<img width="500" height="100" alt="image" src="https://github.com/user-attachments/assets/ceb40157-9fbf-4869-b0dd-e8c57f20f1f9" />
+
 If you're still having issues feel free to start a post and I'll do what I can to help.
 
 
