@@ -8,7 +8,10 @@ The complete set of requirements are:
 
 
 ## I still can't trigger the first event in Adventurer's Guild !
-Please check that your Content Patcher and SMAPI versions are up to date. If you're still having issues feel free to start a post and I'll do what I can to help.
+- Please check that your Content Patcher and SMAPI versions are up to date.
+- Also check that both the content pack and main mod are installed properly and are the same version.
+
+If you're still having issues feel free to start a post and I'll do what I can to help.
 
 
 ## How do I get elected?
