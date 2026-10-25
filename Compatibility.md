@@ -15,7 +15,7 @@
 
 
 ## Compatibility Details
-While most of the compatibility  updates are just dialogue changes (i.e. Lewis -> you) there are some more specific compatibility handling code on certain mods.
+While most of the compatibility  updates are just dialogue changes (i.e. Lewis -> you) there is some more specific compatibility handling code on certain mods.
 
 ### Stardew Valley Expanded (SVE)
 - Handling Morris as mayor - Specific handling is put in to deal with Morris being Mayor though the Joja route in SVE. This is mostly a straight swap in the events and dialogue of Morris for Lewis. The road council meeting is removed if Morris has already done up the roads. Once you are mayor the mod will block the Morris becoming mayor storyline if you haven't already done it.
