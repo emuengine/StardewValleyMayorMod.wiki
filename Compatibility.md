@@ -7,11 +7,12 @@
 | [Little Red School House](https://www.nexusmods.com/stardewvalley/mods/9695) | Supported |
 | [Money Sinks - Dark Offerings](https://www.nexusmods.com/stardewvalley/mods/45404) | [Supported](Compatibility/#money-sinks---dark-offerings) |
 | [Law & Order SV](https://www.nexusmods.com/stardewvalley/mods/23979) | [Partial](Compatibility/#law--order-sv-partial) |
-| Marnie x Marlon | Requested |
-| Pelican Town Municipal - Custom NPC | Requested |
-| Sword and Sorcery - A Fantasy Expansion for East Scarp | Requested |
-| The Ranch Expansion Marnie and Jas | Requested|
-| Marnie Deserves Better | Requested|
+| [Sword and Sorcery - A Fantasy Expansion for East Scarp](https://www.nexusmods.com/stardewvalley/mods/12369) | In Progress |
+| [Stardew Access](https://www.nexusmods.com/stardewvalley/mods/16205) | In Progress | 
+| [Marnie x Marlon](https://www.nexusmods.com/stardewvalley/mods/34255) | Requested |
+| [Pelican Town Municipal - Custom NPC](https://www.nexusmods.com/stardewvalley/mods/38698) | Requested |
+| [The Ranch Expansion Marnie and Jas](https://www.nexusmods.com/stardewvalley/mods/5070) | Requested|
+| [Marnie Deserves Better](https://www.nexusmods.com/stardewvalley/mods/7686) | Requested|
 
 
 ## Compatibility Details
