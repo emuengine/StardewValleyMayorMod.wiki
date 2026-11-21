@@ -10,6 +10,7 @@ Only the host farmer can become mayor and the starting event at the Adventure Gu
 - Farmhands get to see events where Lewis is worried
 - Everyone will get a reminder mail to vote tomorrow.
 - They get to vote in the election.
+- See the effects of mayors changes to the town.
 
 ### Farmhand voting
 Every player is an voter and their vote actually do count in the result. They can vote in the Ballot area/office like everyone else.
