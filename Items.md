@@ -44,4 +44,4 @@ ID - (F)EmuEngine.MayorModCP_GoldStatue
 
 _"Because you're worth it!"_
 
-Acquired by melting down "Solid Gold Lewis" using the furnace. It takes a day to make. The statue is a dynamic item and it is rendered from the farmer's actual appearance (shirt, trousers, hair, hat, and accessories) and converted with a gold filter. You can interact with the placed statue to refresh the appearance of the statue to your current look.
+Acquired by melting down "Solid Gold Lewis" using the furnace. It takes a day to make. The statue is a dynamic item and it is rendered from the farmer's actual appearance (shirt, trousers, hair, hat, and accessories) and converted with a gold filter. You can interact with the placed statue to refresh the appearance of the statue to your current look. Interaction only works for the host in multiplayer.
