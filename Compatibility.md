@@ -23,6 +23,7 @@ While most of the compatibility  updates are just dialogue changes (i.e. Lewis -
 - More Villages - With SVE there are more villagers so as a result there are more [voters](The-Campaign#stardew-valley-expanded-voters) in the election. This actually makes it a bit harder to become elected.
 - Map updates -  The town is a little different in SVE and the road [updates](Council-Meetings#stardew-valley-expanded-roads-changes) are changed to reflect that.
 - Expanding Grandpa's Farm - the farm expansion storyline is now handled by you if you're the mayor. After the event for the the red book of deeds in the Town Hall can be used to purchase the land next to the farm.
+- Joja Emporium gives double tax income (400G)
 
 ### Money Sinks - Dark Offerings
 - Town Hall Basement - Since this involves a lot of editing of the basement for the Manor house this has just been moved to a subbasement. To get to the vanilla basement you can just use a stairs in the basement of the Town Hall.
