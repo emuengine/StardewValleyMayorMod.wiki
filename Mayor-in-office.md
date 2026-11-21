@@ -14,7 +14,7 @@ Once completed the town hall will have the following services:
 - Lost and found - recover lost items.
 - Divorce book - You gotta marry them all.
 - Deeds records - Used in ([SVE](Compatibility)) for adding Grandpa's farm.
-- Mayor's desk - Allows you to plan council meetings.
+- Mayor's desk - Allows you to plan council meetings and manage the budget.
 
 The building also now allows you to personalize the walls and floors to whatever you like (if Joja blue isn't your thing 😛).
 
@@ -26,20 +26,34 @@ The basement is also cleared out and you can put whatever you want in there. The
 
 The pictures stuck to the wall on the right allow you to [reset](Reset-the-mod) the mod if you no longer want to be mayor
 
-## Council Meetings
+### Council Meetings
 
 Now that you're mayor you can enact some changes in Pelican town. This is done through the [council meetings](Council-Meetings). The council meetings are chosen from the menu when you select the Mayor's desk. The first council meeting is an introduction meeting and after that you will be asked to decide on certain issues for the town.
 
 The council meetings available are:
 - Intro council meeting.
-- Public safety and security issues.
 - Saloon licensing.
+- Community fundraiser.
+- Public safety and security issues.
 - Tidy town initiative.
 - Clean river initiative.
-- Road infrastructure improvement.
 - Strategic supply reserve.
+- Healthcare funding.
+- Road infrastructure improvement.
 
 Once a meeting is chosen it will take place the following [Thursday](Configuration)
+
+### Town treasury and taxes. 
+After the intro event with Lewis the budget menu become available. Unfortunately Lewis did not keep good care of the towns finances so the town starts with -1,000 in debt. In order to pay for changes you want to make to the town you can now collect taxes from the various businesses in town. The town treasury is separate from your personal money. You can collect 200 from each and business it will reset at the start of every season. 
+
+TaxPayers:
+- Blacksmith (Clint)
+- Stardrop Saloon (Gus)
+- Marnie's Ranch (Marnie)
+- General Store (Pierre)
+- Carpenters Shop (Robin)
+- Fishing Shop (Willy)
+- JojaMart (Morris)
 
 ## Events
 
