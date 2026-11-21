@@ -47,6 +47,9 @@ Once a meeting is chosen it will take place the following [Thursday](Configurati
 ### Town treasury and taxes
 After the intro event with Lewis the budget menu become available. Unfortunately Lewis did not keep good care of the towns finances so the town starts with -1,000 in debt. In order to pay for changes you want to make to the town you can now collect taxes from the various businesses in town. The town treasury is separate from your personal money. You can collect 200 from each and business it will reset at the start of every season. 
 
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/82fa507c-a456-4dd3-94be-e3553e87eb2b" />
+
+
 TaxPayers:
 - Blacksmith (Clint)
 - Stardrop Saloon (Gus)
