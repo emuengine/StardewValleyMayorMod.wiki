@@ -34,16 +34,17 @@ The council meetings available are:
 - Intro council meeting.
 - Saloon licensing.
 - Community fundraiser.
-- Public safety and security issues.
-- Tidy town initiative.
-- Clean river initiative.
-- Strategic supply reserve.
-- Healthcare funding.
-- Road infrastructure improvement.
+- Public safety and security issues. (300/month)
+- Tidy town initiative. (300)
+- Clean river initiative. (300)
+- Strategic supply reserve. (700)
+- Healthcare funding. (400/month)
+- Road infrastructure improvement. (2400)
+- Desert bus fare subsidy (700/1500)
 
 Once a meeting is chosen it will take place the following [Thursday](Configuration)
 
-### Town treasury and taxes. 
+### Town treasury and taxes
 After the intro event with Lewis the budget menu become available. Unfortunately Lewis did not keep good care of the towns finances so the town starts with -1,000 in debt. In order to pay for changes you want to make to the town you can now collect taxes from the various businesses in town. The town treasury is separate from your personal money. You can collect 200 from each and business it will reset at the start of every season. 
 
 TaxPayers:
