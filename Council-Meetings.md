@@ -13,6 +13,19 @@ This is the first council meeting where the councilors will introduce their role
 - Unlocks other council meetings 
 
 
+## Saloon licensing.
+### Description
+Gus requests that the council considers changing the licensing rules so the saloon can increase its opening hours from 	12:00pm to 12:00am to 10:00am-1.30am. 
+### Outcome
+- Updates to some villager schedules
+- Saloon hours are changed to 10:00am-1.30am
+
+
+## Community fundraiser.
+### Description
+### Outcome
+
+
 ## Public safety and security issues.
 ### Description
 Marlon is concerned about the security of the town. There are monsters getting out of the mines and attacking people. The suggestion is to hire a security guard to guard the entrance to the mines.
@@ -49,15 +62,6 @@ Marlon is concerned about the security of the town. There are monsters getting o
 <img width="300" height="280" alt="image" src="https://github.com/user-attachments/assets/e52d8177-d4ae-45a6-80a0-d52a543c8304" />
 
 
-
-## Saloon licensing.
-### Description
-Gus requests that the council considers changing the licensing rules so the saloon can increase its opening hours from 	12:00pm to 12:00am to 10:00am-1.30am. 
-### Outcome
-- Updates to some villager schedules
-- Saloon hours are changed to 10:00am-1.30am
-
-
 ## Tidy town initiative.
 ### Description
 The council members have noticed that the town is filled with a lot of rubbish and looks terrible because of it. They are looking to hire a cleanup crew to clean up the town and make it look better.
@@ -71,6 +75,29 @@ The council members have noticed that the town is filled with a lot of rubbish a
 Following on from the tidy town initiative it is mentioned that willy has been saying the the rivers are also filled with trash and his fishing lines keep snagging. They want to solve this by extend the clean up effort to the rivers.
 ### Outcome
 - Rubbish removed from rivers. Chance of finding trash when fishing is now 0.01f
+
+
+## Strategic supply reserve.
+### Description
+Due to the news of the devastating flooding in Lilly Valley the council members are worried about Pelicans town own preparedness in case of a disaster. The ideas is brought up to create a strategic reserve of resource in case of disasters. If the mayor agrees to this then Maru will offer to clean out the extra room in the basement for storages of the strategic reserves. This will take a day to be cleaned up and then Maru will send a mail saying its ready.
+
+<img width="950" height="700" alt="image" src="https://github.com/user-attachments/assets/a4d31ebe-5d28-45e6-b959-cc97f113acb8" />
+
+ In the new room there will be a box where you can put the items for the strategic reserve.
+- 100 vegetables
+- 200 hardwood
+- 50 torches
+- ~~500 stone~~
+- ~~50 copper bars~~
+- ~~5 life elixirs~~
+### Outcome
+- Get mail from governor.
+- ~~Prevents disaster event.~~
+
+
+## Healthcare funding.
+### Description
+### Outcome
 
 
 ## Road infrastructure improvement.
@@ -90,19 +117,6 @@ In the agenda this week is the upgrade of the towns roads. There are look of are
 <img width="400" height="350" alt="image" src="https://github.com/user-attachments/assets/34203db4-3141-4ada-9e8d-9b12443bf03f" />
 
 
-## Strategic supply reserve.
+## Desert bus fare subsidy.
 ### Description
-Due to the news of the devastating flooding in Lilly Valley the council members are worried about Pelicans town own preparedness in case of a disaster. The ideas is brought up to create a strategic reserve of resource in case of disasters. If the mayor agrees to this then Maru will offer to clean out the extra room in the basement for storages of the strategic reserves. This will take a day to be cleaned up and then Maru will send a mail saying its ready.
-
-<img width="950" height="700" alt="image" src="https://github.com/user-attachments/assets/a4d31ebe-5d28-45e6-b959-cc97f113acb8" />
-
- In the new room there will be a box where you can put the items for the strategic reserve.
-- 100 vegetables
-- 200 hardwood
-- 50 torches
-- ~~500 stone~~
-- ~~50 copper bars~~
-- ~~5 life elixirs~~
 ### Outcome
-- Get mail from governor.
-- ~~Prevents disaster event.~~
