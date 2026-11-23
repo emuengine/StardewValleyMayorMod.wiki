@@ -35,3 +35,9 @@ While most of the compatibility  updates are just dialogue changes (i.e. Lewis -
 ### Law & Order SV (partial)
 - Lewis in Jail - Lewis' schedule should be handled correctly with him being in jail and the mayor mod being used. This still probably need a bit of work to be more seamless but it should be good enough to not interfere too noticeably.
 - The new characters added by this mod are nor able to vote or even really acknowledge the election going on.
+
+
+### Stardew Access
+Screen-reader labels for:
+- Interactable tiles - Voting desk, booths and ballot boxes.
+- Menus - Heading labels, buttons, budget rows and checkboxes.
