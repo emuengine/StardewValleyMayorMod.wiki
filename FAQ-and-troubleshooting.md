@@ -61,13 +61,29 @@ There are two ways:
 1. Interact with the old photos on the wall in the Town Hall basement and confirm. The mod resets after sleep.
 <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/37943f61-83d1-4ceb-92f4-9b40e1730df9" />
 
-2. Using the SMAPI console run this
+2. Using the SMAPI console run one of these commands
+
+- Reset to start of mod
 ```
 MayorModReset
+```
+- Reset to voting day
+```
+MayorModReset voting
+```
+- Reset to start of of being mayor
+```
+MayorModReset mayor
 ```
 
 ## Why are Council meetings/Budget menu missing?
 You need to have seen Lewis' introduction event. This takes place on Monday or Tuesdays after the Town council introduction.
+
+## Can I skip having to collect tax?
+Yes you can just use the console commands to add or remove whatever amount you want from the treasury.
+```
+MayorModTreasury <AMOUNT>
+```
 
 ## I accepted a council proposal but nothing has changed.
 Most council events not cost money to the town so if you haven't collected enough tax money they will become outstanding payments. You can see outstanding payments in the budget menu.
