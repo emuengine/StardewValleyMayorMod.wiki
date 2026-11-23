@@ -42,10 +42,10 @@ The council meetings available are:
 - Road infrastructure improvement. (2400)
 - Desert bus fare subsidy (700/1500)
 
-Once a meeting is chosen it will take place the following [Thursday](Configuration)
+Once a meeting is chosen it will take place the following [Thursday](Configuration) If you change your mind declined proposals can be reran in the reconsider menu.
 
 ### Town treasury and taxes
-After the intro event with Lewis the budget menu become available. Unfortunately Lewis did not keep good care of the towns finances so the town starts with -1000G in debt. In order to pay for changes you want to make to the town you can now collect taxes from the various businesses in town. The town treasury is separate from your personal money. You can collect 200G from each and business it will reset at the start of every season. 
+After the intro event with Lewis the budget menu become available. Unfortunately Lewis did not keep good care of the towns finances so the town starts with -1000G in debt. In order to pay for changes you want to make to the town you can now collect taxes from the various businesses in town. The town treasury is separate from your personal money. You can talk to each of the business owners in town to collect 200G tax. This will reset at the start of every season. 
 
 <img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/82fa507c-a456-4dd3-94be-e3553e87eb2b" />
 
@@ -58,6 +58,8 @@ TaxPayers:
 - Carpenters Shop (Robin)
 - Fishing Shop (Willy)
 - JojaMart (Morris)
+
+If you complete the community center route Joja will close and as a result stop paying tax. See ([SVE](Compatibility)) for Joja Emporium changes.
 
 ## Events
 
