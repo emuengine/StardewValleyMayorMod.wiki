@@ -28,6 +28,9 @@ While most of the compatibility  updates are just dialogue changes (i.e. Lewis -
 ### Money Sinks - Dark Offerings
 - Town Hall Basement - Since this involves a lot of editing of the basement for the Manor house this has just been moved to a subbasement. To get to the vanilla basement you can just use a stairs in the basement of the Town Hall.
 
+### Sword & Sorcery
+- Events with Roslin and Dandelion are moved to Marnie's once you become mayor including the locked out event at the front door.
+
 
 ### Law & Order SV (partial)
 - Lewis in Jail - Lewis' schedule should be handled correctly with him being in jail and the mayor mod being used. This still probably need a bit of work to be more seamless but it should be good enough to not interfere too noticeably.
