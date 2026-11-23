@@ -1,4 +1,4 @@
-The council meetings are meeting of the town council where the mayor can decide on changes that can be made to the town. The meetings are scheduled by using the mayor desk and selecting the next meeting topic. The meetings will take place on Thursday by default. The meeetings start when you enter the Town Hall.
+The council meetings are where the town council and the mayor can decide on changes that can be made to the town. The meetings are scheduled by using the mayor desk and selecting the next meeting topic. The meetings will take place on Thursday by default. The meetings start when you enter the Town Hall.
 
 <img width="800" height="350" alt="image" src="https://github.com/user-attachments/assets/7d3860ef-4ea7-434f-af09-f6f507dc0d7c" />
 
@@ -15,7 +15,9 @@ This is the first council meeting where the councilors will introduce their role
 
 ## Saloon licensing.
 ### Description
-Gus requests that the council considers changing the licensing rules so the saloon can increase its opening hours from 	12:00pm to 12:00am to 10:00am-1.30am. 
+Gus requests that the council considers changing the licensing rules so the saloon can increase its opening hours from 	12:00pm to 12:00am to 10:00am-1.30am.
+
+Cost - Free 
 ### Outcome
 - Updates to some villager schedules
 - Saloon hours are changed to 10:00am-1.30am
@@ -23,12 +25,19 @@ Gus requests that the council considers changing the licensing rules so the salo
 
 ## Community fundraiser.
 ### Description
+Penny has heard about the budget deficit and wants to help. She suggests a running a bake sale with Vincent and Jas in the saloon. This is available once you have seen the introductory council meeting and Lewis's tax introduction but only while the town treasury is in the red.
+
+Cost - Free
 ### Outcome
+Unlocks the [saloon fundraiser](Events). The event in the saloon will add 500G to the town treasury. If you declined it can still be reconsidered while the treasury is negative.
+
 
 
 ## Public safety and security issues.
 ### Description
 Marlon is concerned about the security of the town. There are monsters getting out of the mines and attacking people. The suggestion is to hire a security guard to guard the entrance to the mines.
+
+Cost - 300G per month
 ### Outcome
 - Officer Mike will now guard the mines.
 - The player wont lose gold if they pass out after dark.
@@ -65,6 +74,8 @@ Marlon is concerned about the security of the town. There are monsters getting o
 ## Tidy town initiative.
 ### Description
 The council members have noticed that the town is filled with a lot of rubbish and looks terrible because of it. They are looking to hire a cleanup crew to clean up the town and make it look better.
+
+Cost - 300G
 ### Outcome
 - Cleans town using the Bear cleanup code.
 - Unlocks other Clean river initiative.
@@ -73,6 +84,8 @@ The council members have noticed that the town is filled with a lot of rubbish a
 ## Clean river initiative.
 ### Description
 Following on from the tidy town initiative it is mentioned that willy has been saying the the rivers are also filled with trash and his fishing lines keep snagging. They want to solve this by extend the clean up effort to the rivers.
+
+Cost - 300G
 ### Outcome
 - Rubbish removed from rivers. Chance of finding trash when fishing is now 0.01f
 
@@ -81,6 +94,7 @@ Following on from the tidy town initiative it is mentioned that willy has been s
 ### Description
 Due to the news of the devastating flooding in Lilly Valley the council members are worried about Pelicans town own preparedness in case of a disaster. The ideas is brought up to create a strategic reserve of resource in case of disasters. If the mayor agrees to this then Maru will offer to clean out the extra room in the basement for storages of the strategic reserves. This will take a day to be cleaned up and then Maru will send a mail saying its ready.
 
+Cost - 700G
 <img width="950" height="700" alt="image" src="https://github.com/user-attachments/assets/a4d31ebe-5d28-45e6-b959-cc97f113acb8" />
 
  In the new room there will be a box where you can put the items for the strategic reserve.
@@ -97,12 +111,20 @@ Due to the news of the devastating flooding in Lilly Valley the council members 
 
 ## Healthcare funding.
 ### Description
+Maru want to have the town help fund the clinic so the prices can be lower.
+ 
+Cost - 400G per month
 ### Outcome
+Energy Tonic and Muscle Remedy cost 300G instead of 1,000G.
+
+This discount will stop if funding is disabled or a monthly payment is not made.
 
 
 ## Road infrastructure improvement.
 ### Description
 In the agenda this week is the upgrade of the towns roads. There are look of areas the are mostly dirt paths. George has been having a hard time getting around town lately. The request is to improve the road infrastructure in the town.
+
+Cost - 2,400G
 ### Outcome
 -Roads Added to town
 ### Road changes
@@ -119,4 +141,12 @@ In the agenda this week is the upgrade of the towns roads. There are look of are
 
 ## Desert bus fare subsidy.
 ### Description
+This proposal is to subsidise the bus tickets to Calico Desert. This available once the bus is repaired. 
+
+| Proposal | Cost |
+|---|---|
+| Half price travel | 700G |
+| Free travel | 1,500G |
+
 ### Outcome
+Free travel or Half price travel on the Calico Desert bus.
