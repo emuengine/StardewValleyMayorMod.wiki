@@ -7,7 +7,7 @@
 | [Little Red School House](https://www.nexusmods.com/stardewvalley/mods/9695) | Supported |
 | [Money Sinks - Dark Offerings](https://www.nexusmods.com/stardewvalley/mods/45404) | [Supported](Compatibility/#money-sinks---dark-offerings) |
 | [Sword and Sorcery - A Fantasy Expansion for East Scarp](https://www.nexusmods.com/stardewvalley/mods/12369) | [Supported](Compatibility#sword--sorcery) |
-| [Stardew Access](https://www.nexusmods.com/stardewvalley/mods/16205) | Supported | 
+| [Stardew Access](https://www.nexusmods.com/stardewvalley/mods/16205) | [Supported](Compatibility#stardew-access) | 
 | [Law & Order SV](https://www.nexusmods.com/stardewvalley/mods/23979) | [Partial](Compatibility/#law--order-sv-partial) |
 | [Marnie x Marlon](https://www.nexusmods.com/stardewvalley/mods/34255) | Requested |
 | [Pelican Town Municipal - Custom NPC](https://www.nexusmods.com/stardewvalley/mods/38698) | Requested |
@@ -38,6 +38,6 @@ While most of the compatibility  updates are just dialogue changes (i.e. Lewis -
 
 
 ### Stardew Access
-Screen-reader labels for:
-- Interactable tiles - Voting desk, booths and ballot boxes.
-- Menus - Heading labels, buttons, budget rows and checkboxes.
+- Screen-reader labels for:
+    - Interactable tiles - Voting desk, booths and ballot boxes.
+    - Menus - Heading labels, buttons, budget rows and checkboxes.
