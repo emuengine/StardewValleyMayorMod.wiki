@@ -26,6 +26,8 @@ The basement is also cleared out and you can put whatever you want in there. The
 
 The pictures stuck to the wall on the right allow you to [reset](Reset-the-mod) the mod if you no longer want to be mayor
 
+## Mayor Desk Menu
+
 ### Council Meetings
 
 Now that you're mayor you can enact some changes in Pelican town. This is done through the [council meetings](Council-Meetings). The council meetings are chosen from the menu when you select the Mayor's desk. The first council meeting is an introduction meeting and after that you will be asked to decide on certain issues for the town.
@@ -34,21 +36,27 @@ The council meetings available are:
 - Intro council meeting.
 - Saloon licensing.
 - Community fundraiser.
-- Public safety and security issues. (300/month)
-- Tidy town initiative. (300)
-- Clean river initiative. (300)
-- Strategic supply reserve. (700)
-- Healthcare funding. (400/month)
-- Road infrastructure improvement. (2400)
-- Desert bus fare subsidy (700/1500)
+- Public safety and security issues. (300G/month)
+- Tidy town initiative. (300G)
+- Clean river initiative. (300G)
+- Strategic supply reserve. (700G)
+- Healthcare funding. (400G/month)
+- Road infrastructure improvement. (2400G)
+- Desert bus fare subsidy (700G/1500)
 
-Once a meeting is chosen it will take place the following [Thursday](Configuration) If you change your mind declined proposals can be reran in the reconsider menu.
+Once a meeting is chosen it will take place the following [Thursday](Configuration). Some proposal will cost money to the town treasury yo enact them. Their effects wont be active until paid for. If you decline the proposal you can change your mind in the reconsider options menu.
 
-### Town treasury and taxes
-After the intro event with Lewis the budget menu become available. Unfortunately Lewis did not keep good care of the towns finances so the town starts with -1000G in debt. In order to pay for changes you want to make to the town you can now collect taxes from the various businesses in town. The town treasury is separate from your personal money. You can talk to each of the business owners in town to collect 200G tax. This will reset at the start of every season. 
+### Budget
+
+After the intro event with Lewis the budget menu become available. The budget menu shows the incoming and outgoing costs for the treasury for the current season. These reset on the 1st of each season. The current balance for the treasury is shown in the top left while in the Town Hall. The outstanding costs menu shows the accepted proposals that the treasury could not afford. Their effects will activate once paid for.
 
 <img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/82fa507c-a456-4dd3-94be-e3553e87eb2b" />
 
+Once there are active council effect they can be toggled on or off in the options menu. These can be toggled without further charge. Some changes may not take effect until the next day.
+
+
+## Town treasury and taxes
+Unfortunately Lewis did not keep good care of the towns finances so the town starts with -1000G in debt. In order to pay for changes to the town you can now collect taxes from the various businesses in town. The town treasury is separate from your personal money. You can talk to each of the business owners in town and collect 200G tax from each. This will reset at the start of every season. 
 
 TaxPayers:
 - Blacksmith (Clint)
@@ -59,8 +67,9 @@ TaxPayers:
 - Fishing Shop (Willy)
 - JojaMart (Morris)
 
-If you complete the community center route Joja will close and as a result stop paying tax. See ([SVE](Compatibility)) for Joja Emporium changes.
+If you complete the community center route Joja will close and as a result stop paying tax. See the [compatibility](Compatibility) page for Joja Emporium changes in Stardew Valley Expanded.
+
 
 ## Events
 
-There are also other [events](Events) that may happen while mayor but these are currently of a random nature when entering the Town Hall.
+There are also other [events](Events) that may happen while mayor but these are currently of a random nature when entering the Town Hall. Robin's construction grant(2000G) and the saloon fundraiser(500G) have effects on the towns budget.
