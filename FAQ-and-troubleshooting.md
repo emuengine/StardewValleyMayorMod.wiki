@@ -86,7 +86,7 @@ MayorModTreasury <AMOUNT>
 ```
 
 ## I accepted a council proposal but nothing has changed.
-Most council events not cost money to the town so if you haven't collected enough tax money they will become outstanding payments. You can see outstanding payments in the budget menu.
+Most council events now cost money to the town so if you haven't collected enough tax money they will become outstanding payments. You can see outstanding payments in the budget menu.
 
 ## When is the next release?
 You can check out the [github releases](https://github.com/emuengine/StardewValleyMayorMod/releases) page. This contains full and pre-releases. These are releases which are versioned properly and fine to use but not tested as much. Any build that goes to NexusMods will go through a more thorough test run.
