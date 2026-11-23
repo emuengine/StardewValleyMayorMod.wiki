@@ -22,6 +22,13 @@ Some useful reference material for modders if you want to build compatibility wi
 | EmuEngine.MayorModCP_RiverCleanup | Clean river initiative passed |
 | EmuEngine.MayorModCP_SecurityOnGuard | Public safety meeting passed |
 | EmuEngine.MayorModCP_StrategicReserve | Strategic supply reserve meeting passed |
+| EmuEngine.MayorModCP_BusFareHalf | Half bus fare subsidy is active |
+| EmuEngine.MayorModCP_BusFareFree | Full bus fare subsidy is active |
+| EmuEngine.MayorModCP_HealthcareFunding | Healthcare funding is active |
+| EmuEngine.MayorModCP_ConstructionGrant | Instant construction is active |
+| EmuEngine.MayorModCP_FundraiserAgreed | Fundraiser proposal passed |
+| EmuEngine.MayorModCP_FundraiserIncome | Fundraiser income received this season |
+| EmuEngine.MayorModCP_DisabledEffect_&lt;EVENT_FLAG&gt; | Disabled effect for effect toggle |
 | EmuEngine.MayorModCP_ModNeedsReset | A total mod reset is pending for the next day |
 | EmuEngine.MayorModCP_CouncilMeetingPlanned<[ID](Modder-reference#council-meeting-ids)> | A council meeting with the agenda <ID> is scheduled |
 
@@ -37,6 +44,9 @@ These Ids are prefixed with "EmuEngine.MayorModCP_CouncilMeetingPlanned" to get 
 | StrategicReserve | Meeting about creating a strategic reserve in case of disaster. |
 | TownRoads | Meeting about adding more roads. |
 | TownSecurity | Meeting about town security and adding Officer Mike as a guard on the mines. |
+| BusFare | Meeting about bus fares town paying for bus. |
+| HealthcareFunding | Meeting about subsidising the clinic. |
+| Fundraiser | Meeting about running community bake sale to raise money. |
 
 
 ## Harmony Patches
@@ -51,6 +61,7 @@ So I have a Harmony Handler for patching various methods in SDV. It's probably u
 | Furniture.checkForAction | Makes the gold statue interactable so you can set the texture. |
 | StardewValley.Object.placementAction | Specific check for EmuEngine.MayorModCP_ManorHouseBasement location so the staircase warps you to the vanilla basement. Compatibility with Nullnnow.MS-Offerings. |
 | SpecialOrder.GetDaysLeft | Sets it so Strategic Reserve special order never runs out of days and always set to 100. |
+| JojaMart.checkAction | Allows you to collect tax from vanilla Morris. |
 
 
 ## Custom event commands
@@ -62,3 +73,5 @@ So I spent quite a long time on that first event getting Gil to walk. These are 
 | emuEngineMayorMod_retrieveMapTile | layer x y storageKey deleteOnRetrieve | Restores a previously stored tile to a position. deleteOnRetrieve  is optional |
 | emuEngineMayorMod_clearDialogueEvent | topicId | Removes a conversation topic from activeDialogueEvents & previousActiveDialogueEvents. |
 | emuEngineMayorMod_clearSeenEvent | eventId | Removes an event Id from the farmers eventsSeen list so it can replay. |
+| emuEngineMayorMod_chargeTreasury | costKey | Pay money from the treasury and activate the effects or just record an outstanding cost. |
+
