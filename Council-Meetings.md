@@ -29,7 +29,9 @@ Penny has heard about the budget deficit and wants to help. She suggests a runni
 
 Cost - Free
 ### Outcome
-Unlocks the [saloon fundraiser](Events). The event in the saloon will add 500G to the town treasury. If you declined it can still be reconsidered while the treasury is negative.
+- Unlocks the [saloon fundraiser](Events). The event in the saloon will add 500G to the town treasury. 
+
+If you declined it can still be reconsidered while the treasury is negative.
 
 
 
@@ -115,7 +117,7 @@ Maru want to have the town help fund the clinic so the prices can be lower.
  
 Cost - 400G per month
 ### Outcome
-Energy Tonic and Muscle Remedy cost 300G instead of 1,000G.
+- Energy Tonic and Muscle Remedy cost 300G instead of 1,000G.
 
 This discount will stop if funding is disabled or a monthly payment is not made.
 
@@ -126,7 +128,7 @@ In the agenda this week is the upgrade of the towns roads. There are look of are
 
 Cost - 2,400G
 ### Outcome
--Roads Added to town
+- Roads Added to town
 ### Road changes
 #### Vanilla roads changes
 <img width="400" height="350" alt="image" src="https://github.com/user-attachments/assets/bfbc1a77-7491-4ad0-bc88-e55a3ff97322" />
@@ -149,4 +151,4 @@ This proposal is to subsidise the bus tickets to Calico Desert. This available o
 | Free travel | 1,500G |
 
 ### Outcome
-Free travel or Half price travel on the Calico Desert bus.
+- Free travel or Half price travel on the Calico Desert bus.
